@@ -1,0 +1,1503 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Factor de Circulación · Estudio 26/09PO</title>
+<meta name="description" content="Estudio del examen de Factor de Circulación de Entrada (26/09PO): lecciones explicadas, tests con nota real y simulacro cronometrado.">
+<meta name="theme-color" content="#1b2436">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='9' y='1' width='14' height='30' rx='5' fill='%231b2436'/%3E%3Ccircle cx='16' cy='8' r='3.6' fill='%233a4256'/%3E%3Ccircle cx='16' cy='16' r='3.6' fill='%233a4256'/%3E%3Ccircle cx='16' cy='24' r='3.6' fill='%2331c27a'/%3E%3C/svg%3E">
+<script>
+(function(){var t='sistema';try{var s=JSON.parse(localStorage.getItem('fc2609')||'{}');if(s.tema)t=s.tema;}catch(e){}document.documentElement.setAttribute('data-theme',t);})();
+</script>
+<style>
+:root{
+  --f-tit:"Bahnschrift","DIN Alternate","DIN 2014","Roboto Condensed","Arial Narrow",sans-serif;
+  --f-txt:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",sans-serif;
+  --f-num:"Bahnschrift","DIN Alternate",ui-monospace,Consolas,monospace;
+  --r:14px; --r2:999px;
+  --e-out:cubic-bezier(.2,.8,.2,1); --e-spring:cubic-bezier(.34,1.56,.64,1);
+  --t1:120ms; --t2:220ms; --t3:300ms;
+  color-scheme:light;
+  --bg:oklch(.972 .006 250); --surf:oklch(.995 .003 250); --surf2:oklch(.94 .012 250);
+  --ink:oklch(.24 .03 258); --muted:oklch(.47 .025 255); --line:oklch(.88 .012 250);
+  --brand:oklch(.44 .13 258); --brand-ink:oklch(.99 .005 250); --brand-soft:oklch(.93 .035 255);
+  --ok:oklch(.52 .14 150); --ok-soft:oklch(.94 .05 150);
+  --bad:oklch(.53 .19 27); --bad-soft:oklch(.95 .035 27);
+  --warn:oklch(.5 .12 70); --warn-soft:oklch(.95 .05 85);
+  --sig-r:oklch(.63 .23 27); --sig-y:oklch(.84 .16 84); --sig-g:oklch(.74 .19 150);
+  --housing:oklch(.235 .025 258); --lamp-off:oklch(.33 .02 258);
+  --sh1:0 1px 2px oklch(.3 .03 258 / .08),0 1px 1px oklch(.3 .03 258 / .05);
+  --sh2:0 10px 28px oklch(.3 .04 258 / .14);
+}
+:root[data-theme="oscuro"]{
+  color-scheme:dark;
+  --bg:oklch(.18 .02 258); --surf:oklch(.225 .022 258); --surf2:oklch(.28 .024 258);
+  --ink:oklch(.95 .01 250); --muted:oklch(.74 .02 252); --line:oklch(.34 .022 258);
+  --brand:oklch(.76 .12 250); --brand-ink:oklch(.18 .03 258); --brand-soft:oklch(.31 .05 255);
+  --ok:oklch(.78 .15 150); --ok-soft:oklch(.3 .05 150);
+  --bad:oklch(.74 .16 27); --bad-soft:oklch(.31 .06 27);
+  --warn:oklch(.84 .13 84); --warn-soft:oklch(.32 .05 84);
+  --housing:oklch(.13 .015 258); --lamp-off:oklch(.27 .02 258);
+  --sh1:0 1px 2px oklch(0 0 0 / .3); --sh2:0 10px 28px oklch(0 0 0 / .4);
+}
+@media (prefers-color-scheme:dark){
+  :root[data-theme="sistema"]{
+    color-scheme:dark;
+    --bg:oklch(.18 .02 258); --surf:oklch(.225 .022 258); --surf2:oklch(.28 .024 258);
+    --ink:oklch(.95 .01 250); --muted:oklch(.74 .02 252); --line:oklch(.34 .022 258);
+    --brand:oklch(.76 .12 250); --brand-ink:oklch(.18 .03 258); --brand-soft:oklch(.31 .05 255);
+    --ok:oklch(.78 .15 150); --ok-soft:oklch(.3 .05 150);
+    --bad:oklch(.74 .16 27); --bad-soft:oklch(.31 .06 27);
+    --warn:oklch(.84 .13 84); --warn-soft:oklch(.32 .05 84);
+    --housing:oklch(.13 .015 258); --lamp-off:oklch(.27 .02 258);
+    --sh1:0 1px 2px oklch(0 0 0 / .3); --sh2:0 10px 28px oklch(0 0 0 / .4);
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--f-txt);min-height:100dvh;padding-bottom:calc(78px + env(safe-area-inset-bottom));-webkit-font-smoothing:antialiased}
+b,strong{font-weight:650}
+a{color:var(--brand)}
+:focus-visible{outline:3px solid color-mix(in oklch,var(--brand) 65%,transparent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{font-family:var(--f-tit);line-height:1.15;letter-spacing:-.005em}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* Cabecera y navegación */
+.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.top-in{max-width:1120px;margin:auto;display:flex;align-items:center;gap:12px;padding:10px 16px;min-height:60px}
+.mark{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit;font:600 17px/1.1 var(--f-tit);margin-right:auto}
+.mark small{display:block;font:500 12px/1.3 var(--f-tit);color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.icon-btn{width:44px;height:44px;border-radius:var(--r2);border:1px solid var(--line);background:var(--surf);color:var(--ink);display:grid;place-items:center;cursor:pointer;transition:transform var(--t2) var(--e-spring),background var(--t1)}
+.icon-btn:active{transform:scale(.92);transition-duration:80ms}
+.icon-btn svg{width:20px;height:20px}
+.tabs{position:fixed;z-index:30;left:0;right:0;bottom:0;display:flex;background:var(--surf);border-top:1px solid var(--line);padding:4px 4px calc(4px + env(safe-area-inset-bottom))}
+.tabs a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:58px;color:var(--muted);text-decoration:none;font:500 11.5px/1.1 var(--f-tit);letter-spacing:.02em;border-radius:12px;position:relative;transition:color var(--t1),transform var(--t2) var(--e-spring);-webkit-tap-highlight-color:transparent}
+.tabs a:active{transform:scale(.94);transition-duration:80ms}
+.tabs svg{width:23px;height:23px}
+.tabs a[aria-current="page"]{color:var(--brand)}
+.tabs a[aria-current="page"]::before{content:"";position:absolute;top:0;left:30%;right:30%;height:3px;border-radius:0 0 3px 3px;background:var(--brand)}
+.badge{position:absolute;top:5px;left:calc(50% + 6px);min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:var(--bad);color:var(--bg);font:700 11px/18px var(--f-num);text-align:center}
+.focus .tabs{display:none}
+.focus{padding-bottom:0}
+@media (min-width:900px){
+  body{padding-bottom:0}
+  .tabs{top:0;bottom:auto;left:auto;right:max(76px,calc((100vw - 1120px)/2 + 76px));height:60px;background:none;border:0;padding:0;gap:2px}
+  .tabs a{flex-direction:row;gap:7px;padding:0 12px;font-size:14.5px;min-height:44px;margin:8px 0}
+  .tabs svg{width:19px;height:19px}
+  .tabs a[aria-current="page"]::before{top:auto;bottom:-8px;left:12px;right:12px;border-radius:3px 3px 0 0}
+  .badge{position:static;margin-left:2px}
+  .mark{margin-right:0}
+  .top-in .icon-btn{margin-left:auto}
+}
+@media (hover:hover){
+  .tabs a:hover{color:var(--ink)}
+  .icon-btn:hover{background:var(--surf2)}
+}
+
+/* Estructura */
+main{max-width:1120px;margin:auto;padding:20px 16px 40px;outline:none}
+.page{max-width:760px;margin:auto}
+.narrow{max-width:680px}
+.title{font-size:34px;margin:6px 0 6px}
+.lead{color:var(--muted);margin:0 0 22px;max-width:60ch}
+.h{font:600 13px/1.2 var(--f-tit);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:30px 0 12px}
+.h3{font:600 17px/1.2 var(--f-tit);margin:22px 0 4px;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.h3 small{font:400 13px var(--f-txt);color:var(--muted)}
+.hint{color:var(--muted);font-size:14px;margin:-4px 0 6px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.row.end{justify-content:space-between}
+.eyebrow{font:600 12.5px/1.2 var(--f-tit);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+
+/* Botones */
+.btn{appearance:none;border:1px solid transparent;border-radius:var(--r);min-height:50px;padding:12px 18px;font:600 16px/1.2 var(--f-txt);display:inline-flex;align-items:center;justify-content:center;gap:10px;cursor:pointer;text-decoration:none;color:var(--ink);background:var(--surf2);transition:transform var(--t2) var(--e-spring),background var(--t1),box-shadow var(--t1),border-color var(--t1);-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;touch-action:manipulation}
+.btn:active{transform:scale(.97);transition-duration:80ms;transition-timing-function:ease-out}
+.btn.primary{background:var(--brand);color:var(--brand-ink);box-shadow:var(--sh1)}
+.btn.ghost{background:transparent;border-color:var(--line)}
+.btn.danger{background:transparent;border-color:color-mix(in oklch,var(--bad) 45%,transparent);color:var(--bad)}
+.btn:disabled{opacity:.4;pointer-events:none}
+.btn svg{width:20px;height:20px;flex:none;transition:transform var(--t2) var(--e-spring)}
+.btn small{display:block;font:400 13.5px/1.3 var(--f-txt);opacity:.82;margin-top:3px}
+.btn.wide{width:100%}
+@media (hover:hover){
+  .btn:hover{background:color-mix(in oklch,var(--surf2) 80%,var(--ink) 8%)}
+  .btn.primary:hover{background:color-mix(in oklch,var(--brand) 88%,var(--ink) 12%);box-shadow:var(--sh2)}
+  .btn.ghost:hover{background:var(--surf2)}
+  .btn.danger:hover{background:var(--bad-soft)}
+  .btn:hover svg{transform:translateX(3px)}
+}
+.continue{width:100%;justify-content:space-between;text-align:left;min-height:76px;padding:16px 20px;margin-top:14px;font-size:19px}
+.continue svg{width:26px;height:26px}
+
+/* Señal ferroviaria */
+.sig{display:inline-flex;flex-direction:column;align-items:center;gap:3px;padding:5px 4px;background:var(--housing);border-radius:9px;flex:none;box-shadow:inset 0 0 0 1px oklch(1 0 0 / .06)}
+.sig i{display:block;width:10px;height:10px;border-radius:50%;background:var(--lamp-off);transition:background var(--t3) var(--e-out),box-shadow var(--t3) var(--e-out)}
+.sig[data-s="r"] i:nth-child(1){background:var(--sig-r);box-shadow:0 0 7px 1px color-mix(in oklch,var(--sig-r) 70%,transparent)}
+.sig[data-s="y"] i:nth-child(2){background:var(--sig-y);box-shadow:0 0 7px 1px color-mix(in oklch,var(--sig-y) 70%,transparent)}
+.sig[data-s="g"] i:nth-child(3){background:var(--sig-g);box-shadow:0 0 7px 1px color-mix(in oklch,var(--sig-g) 70%,transparent)}
+.sig.lg{padding:10px 9px;gap:8px;border-radius:18px;position:relative}
+.sig.lg i{width:26px;height:26px}
+.sig.lg::after{content:"";position:absolute;top:100%;left:50%;width:8px;margin-left:-4px;height:56px;background:var(--housing)}
+.sig-wrap{display:flex;justify-content:center;padding:6px 0 62px}
+.sig.on i{animation:lampOn .6s var(--e-out) both}
+@keyframes lampOn{from{filter:brightness(.3)}}
+
+/* Panel de salidas (cuenta atrás) */
+.board{background:var(--housing);color:oklch(.95 .01 90);border-radius:var(--r);padding:18px 18px 16px;box-shadow:var(--sh2)}
+.board-top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font:500 15px/1.3 var(--f-tit)}
+.board .lbl{font:600 13px/1.3 var(--f-tit);letter-spacing:.16em;text-transform:uppercase;color:var(--sig-y)}
+.count{display:flex;align-items:flex-end;gap:6px;flex-wrap:wrap;margin:14px 0 12px;min-height:58px}
+.count b{font:600 46px/1 var(--f-num);font-variant-numeric:tabular-nums;background:oklch(.31 .02 258);padding:6px 8px 5px;border-radius:8px;position:relative;min-width:1.5ch;text-align:center}
+.count b::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:oklch(.16 .015 258)}
+.count small{font:500 14px/1 var(--f-tit);color:oklch(.78 .02 255);margin:0 8px 6px 0}
+.board-sub{font-size:13.5px;color:oklch(.78 .02 255);border-top:1px dashed oklch(.4 .02 258);padding-top:10px}
+
+/* Hoy toca */
+.today{margin-top:14px;border:1px solid var(--line);border-radius:var(--r);background:var(--surf);padding:16px}
+.today h2{margin:0 0 4px;font-size:21px}
+.today p{margin:0 0 12px;color:var(--muted)}
+.today .row{margin-top:8px}
+.today .btn{flex:1 1 180px}
+
+/* Plan como línea de estaciones */
+.plan{list-style:none;margin:0;padding:0}
+.plan li{display:grid;grid-template-columns:62px 18px 1fr;gap:10px;align-items:start;padding:7px 0;position:relative}
+.plan li::before{content:"";position:absolute;left:79px;top:0;bottom:0;width:2px;background:var(--line)}
+.plan li:first-child::before{top:14px}
+.plan li:last-child::before{bottom:calc(100% - 14px)}
+.plan li.done::before{background:var(--brand)}
+.plan .dia{font:600 13.5px/1.3 var(--f-tit);color:var(--muted);text-align:right;padding-top:2px}
+.plan .st{width:14px;height:14px;margin:4px 0 0 2px;border-radius:50%;border:2px solid var(--line);background:var(--bg);position:relative;z-index:1}
+.plan li.done .st{background:var(--brand);border-color:var(--brand)}
+.plan li.hoy .st{border-color:var(--brand);box-shadow:0 0 0 4px var(--brand-soft)}
+.plan li.hoy .dia,.plan li.hoy .que b{color:var(--ink)}
+.plan .que{font-size:15px;line-height:1.35}
+.plan .que b{font-family:var(--f-tit);font-weight:600}
+.plan .que span{display:block;color:var(--muted);font-size:13.5px}
+.plan li.examen .st{width:18px;height:18px;margin:2px 0 0;border-radius:5px;background:var(--sig-r);border-color:var(--sig-r)}
+
+/* Lista de temas */
+.list{border-top:1px solid var(--line);margin-top:8px}
+.tema{display:flex;align-items:center;gap:14px;padding:12px 6px;border-bottom:1px solid var(--line);text-decoration:none;color:inherit;min-height:68px;transition:background var(--t1),transform var(--t2) var(--e-spring);-webkit-tap-highlight-color:transparent}
+.tema:active{transform:scale(.985);transition-duration:80ms}
+.tema .info{flex:1;min-width:0}
+.tema h4{margin:0;font:600 16.5px/1.25 var(--f-tit)}
+.tema .sub{font-size:13.5px;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap;margin-top:2px}
+.tema .go{width:20px;height:20px;color:var(--muted);flex:none;transition:transform var(--t2) var(--e-spring)}
+.bar{height:4px;background:var(--surf2);border-radius:var(--r2);overflow:hidden;margin-top:7px}
+.bar>i{display:block;height:100%;background:var(--brand);border-radius:inherit;width:0;transition:width .6s var(--e-out)}
+@media (hover:hover){.tema:hover{background:var(--surf)}.tema:hover .go{transform:translateX(3px);color:var(--brand)}}
+
+.home{display:grid;gap:8px}
+@media (min-width:900px){.home{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}.home .h:first-child{margin-top:0}}
+
+/* Barra de ejecución (test, lección) */
+.runbar{display:flex;align-items:center;gap:12px;min-height:44px;font:500 15px/1.2 var(--f-tit);color:var(--muted)}
+.runbar>span:nth-child(2){flex:1;text-align:center;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.back{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 12px 0 8px;margin-left:-8px;border-radius:var(--r2);color:var(--muted);text-decoration:none;background:none;border:0;font:inherit;cursor:pointer;transition:background var(--t1),transform var(--t2) var(--e-spring)}
+.back:active{transform:scale(.95)}
+.back svg{width:18px;height:18px}
+@media (hover:hover){.back:hover{background:var(--surf2);color:var(--ink)}}
+.num{font-family:var(--f-num);font-variant-numeric:tabular-nums}
+.prog{height:4px;background:var(--surf2);border-radius:var(--r2);overflow:hidden;margin:6px 0 18px}
+.prog i{display:block;height:100%;background:var(--brand);transform-origin:left;transition:transform var(--t3) var(--e-out)}
+
+/* Vía de lecciones */
+.track{display:flex;align-items:center;margin:6px 6px 22px 6px;padding-top:4px}
+.track i{flex:1;height:3px;background:var(--line);position:relative}
+.track i::after{content:"";position:absolute;right:-5px;top:-4.5px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--line);box-sizing:border-box;transition:transform var(--t3) var(--e-spring)}
+.track i.done,.track i.now{background:var(--brand)}
+.track i.done::after{background:var(--brand);border-color:var(--brand)}
+.track i.now::after{border-color:var(--brand);transform:scale(1.35);background:var(--bg)}
+
+/* Lección */
+.lesson h1{font-size:30px;margin:0 0 14px}
+.lesson p{font-size:17.5px;line-height:1.62;margin:0 0 14px;max-width:62ch}
+.lesson p b{background:linear-gradient(transparent 62%,var(--brand-soft) 62%);padding:0 1px}
+.truco{margin-top:22px;background:var(--brand);color:var(--brand-ink);border-radius:var(--r);padding:16px 18px 18px;outline:2px solid color-mix(in oklch,var(--brand-ink) 45%,transparent);outline-offset:-7px}
+.truco span{display:block;font:600 12.5px/1.2 var(--f-tit);letter-spacing:.16em;text-transform:uppercase;opacity:.85;margin-bottom:6px}
+.truco p{margin:0;font:600 19px/1.4 var(--f-tit)}
+.truco b{background:none}
+.enter{animation:enter var(--t3) var(--e-out) both}
+@keyframes enter{from{opacity:0;transform:translateY(8px)}}
+
+/* Pregunta */
+.q-meta{display:flex;justify-content:space-between;gap:10px;font:600 12.5px/1.2 var(--f-tit);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.q-p{font:600 21px/1.35 var(--f-tit);margin:0 0 16px}
+.opts{display:grid;gap:10px}
+.opt{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;min-height:58px;padding:14px;border:1.5px solid var(--line);border-radius:var(--r);background:var(--surf);font:inherit;font-size:16.5px;line-height:1.4;color:inherit;cursor:pointer;transition:transform var(--t2) var(--e-spring),border-color var(--t1),background var(--t1),opacity var(--t2);-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.opt:active{transform:scale(.98);transition-duration:80ms}
+.opt .let{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--surf2);font:600 14px var(--f-num);transition:background var(--t1),color var(--t1)}
+.opt>span:last-child{padding-top:3px}
+.opt.sel{border-color:var(--brand);background:var(--brand-soft)}
+.opt.sel .let{background:var(--brand);color:var(--brand-ink)}
+.opt.ok{border-color:var(--ok);background:var(--ok-soft);animation:pop .34s var(--e-spring)}
+.opt.ok .let{background:var(--ok);color:var(--bg)}
+.opt.bad{border-color:var(--bad);background:var(--bad-soft);animation:shake .32s ease-out}
+.opt.bad .let{background:var(--bad);color:var(--bg)}
+.opt.dim{opacity:.5}
+.opt:disabled{cursor:default}
+@media (hover:hover){.opt:not(:disabled):hover{border-color:color-mix(in oklch,var(--brand) 55%,var(--line))}}
+@keyframes pop{45%{transform:scale(1.025)}}
+@keyframes shake{20%{transform:translateX(-5px)}50%{transform:translateX(4px)}80%{transform:translateX(-2px)}}
+.blank{margin-top:10px;width:100%}
+.fb{margin-top:14px}
+.fb-box{border-radius:var(--r);padding:14px 16px;border:1px solid var(--line);background:var(--surf);animation:enter var(--t3) var(--e-out) both}
+.fb-box.is-ok{border-color:color-mix(in oklch,var(--ok) 40%,transparent)}
+.fb-box.is-bad{border-color:color-mix(in oklch,var(--bad) 45%,transparent);background:var(--bad-soft)}
+.fb-box strong{display:block;font:600 17px/1.3 var(--f-tit);margin-bottom:4px}
+.fb-box.is-ok strong{color:var(--ok)}
+.fb-box.is-bad strong{color:var(--bad)}
+.fb-box p{margin:0 0 8px}
+.ref{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;font-size:14.5px;margin:0!important}
+.ref span{font:600 11.5px/1.2 var(--f-tit);letter-spacing:.12em;text-transform:uppercase;padding:4px 7px;border-radius:6px;background:var(--surf2);color:var(--muted)}
+.fb .btn{margin-top:14px;width:100%}
+
+/* Selector segmentado */
+.seg{display:inline-flex;background:var(--surf2);border-radius:var(--r);padding:4px;gap:4px;flex-wrap:wrap}
+.seg button{appearance:none;border:0;background:none;color:var(--muted);font:600 15px var(--f-txt);min-height:44px;min-width:64px;padding:0 14px;border-radius:10px;cursor:pointer;transition:background var(--t1),color var(--t1),transform var(--t2) var(--e-spring)}
+.seg button:active{transform:scale(.95)}
+.seg button[aria-checked="true"]{background:var(--surf);color:var(--ink);box-shadow:var(--sh1)}
+.mix{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+.mix .btn{flex-direction:column;align-items:flex-start;text-align:left;min-height:76px}
+.mix .btn.primary{grid-column:1/-1}
+@media (min-width:640px){.mix .btn.primary{grid-column:auto}}
+
+/* Resultado */
+.score{display:flex;align-items:baseline;gap:6px;margin:6px 0 4px}
+.score .big{font:600 76px/1 var(--f-num);font-variant-numeric:tabular-nums}
+.score small{font:500 22px var(--f-tit);color:var(--muted)}
+.formula{font-size:16px;color:var(--muted);margin:4px 0 0}
+.formula b{color:var(--ink)}
+.rev{border-top:1px solid var(--line);padding:4px 0}
+.rev summary{cursor:pointer;padding:12px 4px;list-style:none;display:flex;gap:10px;align-items:flex-start;font-weight:600;min-height:44px}
+.rev summary::-webkit-details-marker{display:none}
+.rev summary::before{content:"";flex:none;width:10px;height:10px;margin-top:7px;border-radius:50%;background:var(--bad)}
+.rev.ok summary::before{background:var(--ok)}
+.rev.blank-r summary::before{background:var(--line)}
+.rev .body{padding:0 4px 14px 24px}
+.rev .body p{margin:0 0 6px}
+.tag{display:inline-block;font:600 11.5px/1.2 var(--f-tit);letter-spacing:.08em;text-transform:uppercase;padding:4px 8px;border-radius:6px;background:var(--surf2);color:var(--muted)}
+
+/* Simulacro */
+.timer{font:600 22px/1 var(--f-num);font-variant-numeric:tabular-nums;color:var(--ink);padding:8px 10px;border-radius:10px;background:var(--surf2);transition:background var(--t2),color var(--t2)}
+.timer.warn{background:var(--warn-soft);color:var(--warn)}
+.timer.crit{background:var(--bad-soft);color:var(--bad);animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:.6}}
+.qgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px;margin:20px 0 14px}
+.qgrid button{min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:var(--surf);color:var(--muted);font:600 15px var(--f-num);cursor:pointer;transition:transform var(--t2) var(--e-spring),background var(--t1)}
+.qgrid button:active{transform:scale(.92)}
+.qgrid button.has{background:var(--brand-soft);color:var(--ink);border-color:transparent}
+.qgrid button.now{border-color:var(--brand);color:var(--ink)}
+.tip{border-left:3px solid var(--sig-y);padding:10px 14px;background:var(--surf);border-radius:0 var(--r) var(--r) 0;font-size:15px;margin:18px 0 0}
+.tip b{font-family:var(--f-tit)}
+.res2{display:grid;gap:12px;margin-top:16px}
+@media (min-width:640px){.res2{grid-template-columns:1fr 1fr}}
+.rbox{border:1px solid var(--line);border-radius:var(--r);padding:16px;background:var(--surf)}
+.rbox h3{margin:0 0 6px;font-size:17px}
+.rbox .n{font:600 40px/1 var(--f-num);font-variant-numeric:tabular-nums}
+.rbox .n small{font-size:18px;color:var(--muted)}
+.meter{position:relative;height:8px;background:var(--surf2);border-radius:var(--r2);margin:12px 0 8px}
+.meter>i{position:absolute;left:0;top:0;bottom:0;border-radius:inherit;background:var(--ok);width:0;transition:width .7s var(--e-out)}
+.meter.low>i{background:var(--bad)}
+.meter::after{content:"";position:absolute;left:40%;top:-4px;bottom:-4px;width:2px;background:var(--ink);opacity:.55}
+.rbox .st{font-size:14.5px;color:var(--muted)}
+.alert{border-radius:var(--r);padding:14px 16px;margin-top:14px;background:var(--bad-soft);border:1px solid color-mix(in oklch,var(--bad) 40%,transparent)}
+.alert.good{background:var(--ok-soft);border-color:color-mix(in oklch,var(--ok) 40%,transparent)}
+.alert b{font-family:var(--f-tit)}
+.facts{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.facts li{display:flex;gap:12px;align-items:baseline}
+.facts li b{font:600 22px/1 var(--f-num);min-width:56px}
+.history{display:flex;gap:6px;align-items:flex-end;height:64px;margin-top:10px}
+.history i{flex:1;max-width:28px;background:var(--brand-soft);border-radius:4px 4px 0 0;position:relative;min-height:3px}
+.history i.pass{background:var(--brand)}
+
+/* Fallos */
+.fl{border-top:1px solid var(--line)}
+.fl li{list-style:none;border-bottom:1px solid var(--line);padding:12px 2px}
+.fl p{margin:4px 0 0;font-size:15.5px}
+.fl .meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:13.5px;color:var(--muted)}
+.empty{text-align:center;padding:34px 16px;border:1.5px dashed var(--line);border-radius:var(--r);color:var(--muted)}
+.empty h2{color:var(--ink);font-size:21px;margin:12px 0 6px}
+
+.ajustes{margin-top:30px;border-top:1px solid var(--line);padding-top:6px}
+.ajustes .row{align-items:center;justify-content:space-between}
+
+/* Toast */
+#toast{position:fixed;left:50%;bottom:calc(92px + env(safe-area-inset-bottom));transform:translate(-50%,16px);opacity:0;background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:var(--r);font-weight:600;font-size:15px;box-shadow:var(--sh2);pointer-events:none;transition:opacity var(--t2),transform var(--t2) var(--e-spring);z-index:50;max-width:calc(100vw - 32px)}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+@media (min-width:900px){#toast{bottom:28px}}
+
+::view-transition-old(root),::view-transition-new(root){animation-duration:180ms}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:1ms!important;animation-iteration-count:1!important;transition-duration:1ms!important}
+  ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <a class="mark" href="#/inicio" aria-label="Inicio">
+      <span class="sig" data-s="g" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>Factor de Circulación<small>Estudio 26/09PO</small></span>
+    </a>
+    <button class="icon-btn" id="themeBtn" type="button" aria-label="Cambiar tema"></button>
+  </div>
+</header>
+<nav class="tabs" aria-label="Secciones">
+  <a href="#/inicio" data-tab="inicio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.5 12 4l8.5 6.5V20a.5.5 0 0 1-.5.5h-5v-6h-6v6H4a.5.5 0 0 1-.5-.5z"/></svg><span>Inicio</span></a>
+  <a href="#/explica" data-tab="explica"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 5H8a4 4 0 0 1 4 4v11a3 3 0 0 0-3-3H2.5z"/><path d="M21.5 5H16a4 4 0 0 0-4 4v11a3 3 0 0 1 3-3h6.5z"/></svg><span>Explícame</span></a>
+  <a href="#/test" data-tab="test"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 6h10M10 12h10M10 18h10"/><path d="m3.5 6 1.5 1.5L7.5 5M3.5 12l1.5 1.5L7.5 11M3.5 18l1.5 1.5L7.5 17"/></svg><span>Test</span></a>
+  <a href="#/sim" data-tab="sim"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 10v3.8l2.4 2.2M9.5 2.8h5"/></svg><span>Simulacro</span></a>
+  <a href="#/fallos" data-tab="fallos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1L3.5 8.5"/><path d="M3.5 3.5v5h5"/></svg><span>Fallos</span><span class="badge" id="badge" hidden></span></a>
+</nav>
+<main id="app" tabindex="-1"><noscript>Esta web necesita JavaScript activado.</noscript></main>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+// Contenido sacado de los PDF oficiales de ADIF (PNI26/01, 26/09PO). Cada pregunta lleva su artículo.
+window.TEMAS = window.TEMAS || [];
+window.TEMAS.push(
+{
+  id: "rcf1", bloque: "especifico", corto: "RCF · Principios",
+  titulo: "RCF Libro 1 · Principios y definiciones",
+  fuente: "Reglamento de Circulación Ferroviaria, Libro 1, caps. 1 a 4",
+  lecciones: [
+    { t: "Para qué sirve el RCF", p: [
+      "Es el reglamento con las reglas para que trenes y maniobras circulen de forma <b>segura, eficiente y puntual</b>, también cuando algo falla (explotación degradada) y al recuperar el servicio.",
+      "Se aplica en toda la <b>RFIG</b> (Red Ferroviaria de Interés General) y a todo el personal de las EF, de los AI y de otras empresas que intervienen en la circulación.",
+      "Dos actores clave: el <b>AI</b> (Administrador de Infraestructura, como ADIF) y la <b>EF</b> (Empresa Ferroviaria, la que pone el tren y la tracción)."
+    ], k: "AI = el dueño de la vía. EF = el que pone el tren." },
+    { t: "Definiciones que más caen", p: [
+      "<b>Plena vía</b>: entre las señales de entrada de dos estaciones colaterales. Un tren está en plena vía solo cuando <b>todos</b> sus vehículos lo están.",
+      "<b>Trayecto</b>: tramo de línea entre las señales de entrada de dos estaciones.",
+      "<b>Cantón de bloqueo</b>: tramo de vía donde en condiciones normales no puede haber más de un tren a la vez.",
+      "<b>Bloqueo</b>: sistema que mantiene separados los trenes que van por la misma vía y sentido, y evita que otro venga de frente por la misma vía.",
+      "<b>Telefonema</b>: comunicación con formato fijo, número secuencial, hora y quién la emite, y que queda registrada."
+    ], k: "Si un solo vagón sigue en la estación, el tren aún está en la estación." },
+    { t: "Zonas de trabajo junto a la vía", p: [
+      "<b>Zona de peligro</b>: la vía y hasta <b>2 m</b> desde la cara externa de la cabeza del carril, a ambos lados.",
+      "<b>Zona de seguridad</b>: a más de <b>3 m</b> del borde exterior de la cabeza del carril.",
+      "<b>Zona de riesgo</b>: la franja entre las dos (de 2 a 3 m)."
+    ], k: "2 = peligro, 3 = seguridad, en medio = riesgo." },
+    { t: "Qué es «estación» para el RCF", p: [
+      "Instalación de vías y aparatos, <b>protegida por señales</b>, donde hay procesos de circulación.",
+      "Cuentan como estación: <b>PB, PBA, PCA, PAET y bifurcaciones</b>. También cambiadores de ancho y bases de mantenimiento si no están dentro de otra estación.",
+      "Apeadero = solo para subir y bajar viajeros. PAET = adelantar y estacionar trenes. PB = puesto provisional de bloqueo en plena vía."
+    ], k: "PB = provisional · PBA = banalización · PCA = cantonamiento · PAET = adelantar/estacionar." },
+    { t: "Siglas imprescindibles", p: [
+      "<b>ASFA</b>: Anuncio de Señales y Frenado Automático. <b>ERTMS</b> = ETCS + GSM-R. <b>LZB</b>: control continuo del tren.",
+      "<b>BT</b> bloqueo telefónico · <b>BA</b> automático · <b>BLA</b> liberación automática · <b>BCA</b> control automático · <b>BSL</b> señalización lateral.",
+      "<b>LTV</b> limitación temporal de velocidad · <b>CSV</b> cambio significativo de velocidad · <b>EVB</b> entrega de vía bloqueada · <b>BAR</b> boletín de autorización de rebase · <b>MT</b> marche el tren.",
+      "Estación intermitente <b>AC</b> = apta para circulación cerrada; <b>NC</b> = no apta."
+    ], k: "AC = «Apta para Circular». NC = «No Circula»." },
+    { t: "Velocidades según el sistema de protección", p: [
+      "Para empezar servicio, el tren debe llevar operativos: sistema de protección compatible, <b>dispositivo de vigilancia</b> y <b>radiotelefonía</b>.",
+      "Máximas con sistema compatible y operativo: <b>350</b> km/h ERTMS N2 · <b>300</b> ERTMS N1 o LZB · <b>220</b> EBICAB · <b>200</b> ASFA.",
+      "Si no son compatibles, falla uno o no hay sistema en la vía: <b>120 km/h</b>.",
+      "Dotación mínima: <b>1 maquinista</b> si la vía tiene sistema de protección; si no, maquinista + otra persona habilitada."
+    ], k: "350-300-220-200 y, si algo falla, 120." },
+    { t: "Documentos reglamentarios y comunicaciones", p: [
+      "<b>AESF</b> hace las Especificaciones Técnicas de Circulación. <b>AI</b>: Consignas, Avisos y Horarios. <b>EF</b>: Libro de Normas del Maquinista y Libro de Itinerarios del Maquinista.",
+      "Si se contradicen, prevalece: <b>AESF y normas europeas → AI → EF</b>.",
+      "Comunicaciones verbales o escritas. Maquinista ↔ Responsable de Circulación: preferentemente por <b>radiotelefonía</b>. Entre Responsables de Circulación: preferentemente <b>telefonía fija</b>.",
+      "Si no se dice la forma, la comunicación es <b>verbal</b>. El maquinista registra un telefonema con el <b>tren parado</b>."
+    ], k: "Manda primero la Agencia, luego el Administrador y por último la Empresa." }
+  ],
+  preguntas: [
+    { p: "¿Cuál es el ámbito territorial de aplicación del RCF?", o: ["Toda la red ferroviaria española, incluidas las autonómicas", "La Red Ferroviaria de Interés General", "Solo las líneas de alta velocidad", "Las líneas de ancho ibérico"], c: 1, e: "El RCF se aplica en la Red Ferroviaria de Interés General (RFIG).", r: "RCF 1.1.1.2" },
+    { p: "Se considera que un tren está en plena vía cuando…", o: ["Ha rebasado la señal de salida", "La locomotora ha salido de la estación", "Todos sus vehículos están fuera del dominio de ambas estaciones", "Ha rebasado la última aguja de salida"], c: 2, e: "Solo está en plena vía cuando lo están todos los vehículos; si no, se entiende que está en la estación.", r: "RCF 1.1.1.3 (32)" },
+    { p: "Tramo de vía en el que, en condiciones normales, no puede haber más de un tren a la vez:", o: ["Trayecto", "Cantón de bloqueo", "Banda de regulación", "Plena vía"], c: 1, e: "Es la definición de cantón de bloqueo.", r: "RCF 1.1.1.3 (7)" },
+    { p: "La zona de peligro para los trabajos llega hasta…", o: ["1,5 m de la cara externa de la cabeza del carril", "2 m de la cara externa de la cabeza del carril", "3 m del borde exterior de la cabeza del carril", "5 m del eje de la vía"], c: 1, e: "Comprende la vía y hasta una línea a 2 m de la cara externa de la cabeza del carril, a ambos lados.", r: "RCF 1.1.1.3 (58)" },
+    { p: "La zona de seguridad para los trabajos está situada…", o: ["A más de 2 m del carril", "A más de 3 m del borde exterior de la cabeza del carril", "Entre 2 y 3 m del carril", "A más de 5 m del carril"], c: 1, e: "Zona de seguridad: a más de 3 m. Entre 2 y 3 m es la zona de riesgo.", r: "RCF 1.1.1.3 (60)" },
+    { p: "¿Cuál de estas instalaciones NO se considera estación según el RCF?", o: ["PAET", "Bifurcación", "Apeadero", "Puesto de Bloqueo (PB)"], c: 2, e: "Se consideran estación PB, PBA, PCA, PAET y bifurcaciones. El apeadero es solo para subir y bajar viajeros.", r: "RCF 1.1.1.3 (1 y 17)" },
+    { p: "Instalación de carácter provisional en plena vía que permite la intervención temporal en el bloqueo:", o: ["PCA", "PAET", "PB", "PBA"], c: 2, e: "Es el Puesto de Bloqueo (PB).", r: "RCF 1.1.1.3 (34)" },
+    { p: "El Puesto de Cantonamiento (PCA) sirve para…", o: ["Adelantar y estacionar trenes", "Dividir la longitud del cantón de bloqueo", "Banalizar la circulación", "Mandar varias estaciones desde un CTC"], c: 1, e: "El PCA es una instalación de señalización en plena vía que permite dividir la longitud del cantón de bloqueo.", r: "RCF 1.1.1.3 (36)" },
+    { p: "Centro del AI encargado de la gestión y regulación del tráfico en tiempo real:", o: ["Puesto Local de Operaciones", "Puesto de Mando (PM)", "Puesto Regional de Operaciones", "Gabinete de circulación"], c: 1, e: "Es la definición de Puesto de Mando (PM).", r: "RCF 1.1.1.3 (38)" },
+    { p: "¿Qué significa la sigla ASFA?", o: ["Aviso de Seguridad y Frenado Asistido", "Anuncio de Señales y Frenado Automático", "Automatismo de Señalización Ferroviaria Avanzada", "Anuncio de Situación y Freno Asistido"], c: 1, e: "ASFA: Anuncio de Señales y Frenado Automático, repetición de señales en cabina.", r: "RCF 1.1.1.4 (4)" },
+    { p: "El sistema ERTMS agrupa…", o: ["ASFA y LZB", "ETCS y GSM-R", "EBICAB y ETCS", "CTC y GSM-R"], c: 1, e: "ERTMS agrupa al ETCS y al GSM-R.", r: "RCF 1.1.1.4 (30)" },
+    { p: "Una estación intermitente «AC» es aquella que…", o: ["Siempre está abierta", "Permite la circulación de trenes mientras está cerrada", "No permite la circulación mientras está cerrada", "Solo abre para trenes de mercancías"], c: 1, e: "AC = apta para circulación; permite circular estando cerrada si se cumplen las condiciones.", r: "RCF 1.1.1.4 y 1.5.1.16" },
+    { p: "Velocidad máxima de un tren circulando con ASFA en servicio, compatible y operativo:", o: ["160 km/h", "200 km/h", "220 km/h", "300 km/h"], c: 1, e: "ERTMS N2 350, ERTMS N1/LZB 300, EBICAB 220, ASFA 200 km/h.", r: "RCF 1.1.1.7" },
+    { p: "Velocidad máxima con EBICAB en servicio:", o: ["200 km/h", "220 km/h", "250 km/h", "300 km/h"], c: 1, e: "Con EBICAB en servicio, 220 km/h.", r: "RCF 1.1.1.7" },
+    { p: "Si los sistemas de protección de la vía y del tren no son compatibles, la velocidad máxima será:", o: ["80 km/h", "100 km/h", "120 km/h", "160 km/h"], c: 2, e: "Sin compatibilidad, con uno inoperativo o sin sistema en la vía: 120 km/h.", r: "RCF 1.1.1.7 (3 y 4)" },
+    { p: "¿Qué equipamiento NO se exige en cabina para que un tren pueda iniciar servicio?", o: ["Sistema de protección compatible", "Dispositivo de vigilancia", "Radiotelefonía", "Registrador de vídeo frontal"], c: 3, e: "Se exigen sistema de protección compatible (si la vía lo tiene), dispositivo de vigilancia y radiotelefonía.", r: "RCF 1.1.1.7 (1)" },
+    { p: "Material Rodante Auxiliar sin los equipos exigidos, en una línea de más de 200 km/h, puede circular como máximo a:", o: ["50 km/h", "60 km/h", "80 km/h", "100 km/h"], c: 2, e: "80 km/h en líneas de más de 200 km/h y 50 km/h en el resto.", r: "RCF 1.1.1.7 (6)" },
+    { p: "Ante documentos reglamentarios contradictorios sobre lo mismo, el orden de prevalencia es:", o: ["EF, AI, AESF", "AI, AESF, EF", "AESF y normas europeas, AI, EF", "AESF, EF, AI"], c: 2, e: "Prevalece AESF y normas europeas, luego el AI y por último la EF.", r: "RCF 1.2.1.1" },
+    { p: "¿Quién elabora las Consignas?", o: ["La AESF", "Los Administradores de Infraestructura", "Las Empresas Ferroviarias", "El Ministerio"], c: 1, e: "Consignas, Avisos y Horarios de los trenes son del AI.", r: "RCF 1.2.1.1 y 1.2.1.3" },
+    { p: "El Libro de Itinerarios del Maquinista lo elabora…", o: ["El AI", "La AESF", "La EF", "El PM"], c: 2, e: "Libro de Normas y Libro de Itinerarios del Maquinista son de la EF.", r: "RCF 1.2.1.4" },
+    { p: "Las comunicaciones verbales entre Responsables de Circulación se harán preferentemente por…", o: ["Radiotelefonía", "Telefonía fija", "Correo electrónico", "Viva voz"], c: 1, e: "Entre Responsables de Circulación, preferentemente telefonía fija; con maquinistas, radiotelefonía.", r: "RCF 1.4.1.1 (4)" },
+    { p: "Cuando el reglamento no indica expresamente la forma de una comunicación, se entiende que es:", o: ["Escrita", "Por telefonema", "Verbal", "Por radiotelefonía registrada"], c: 2, e: "Si no se indica, se entiende que es verbal.", r: "RCF 1.4.1.1 (11)" },
+    { p: "El Maquinista que deba registrar el contenido de un telefonema lo hará…", o: ["En marcha, a menos de 30 km/h", "Con el tren parado", "Al llegar a destino", "Cuando lo autorice el PM"], c: 1, e: "Lo registra con el tren parado.", r: "RCF 1.4.1.1 (10)" },
+    { p: "En la transmisión del servicio (relevo), el personal que toma el servicio debe…", o: ["Firmar solo el libro de telefonemas", "Hacerse cargo de documentación, impresos, registros y útiles y resolver sus dudas con el saliente", "Esperar instrucciones del PM", "Repetir las pruebas de freno"], c: 1, e: "Se hace cargo de todo y toma conocimiento de la información de seguridad, resolviendo dudas con el saliente.", r: "RCF 1.1.1.6" }
+  ]
+},
+{
+  id: "rcf2", bloque: "especifico", corto: "RCF · Circulación",
+  titulo: "RCF Libro 1 · Conceptos básicos de circulación",
+  fuente: "Reglamento de Circulación Ferroviaria, Libro 1, cap. 5",
+  lecciones: [
+    { t: "Tipos de señales", p: [
+      "<b>Fijas</b>: instaladas en puntos de la vía. Se dividen en fundamentales, indicadoras, de velocidad máxima y de limitación temporal de velocidad.",
+      "<b>Portátiles</b>: las hace el personal en cualquier momento o lugar. <b>De los trenes</b>: las de cabeza y cola.",
+      "Fundamentales por su sitio: <b>preavanzada</b> (antes de la avanzada, en líneas con BLA a más de 160 km/h), <b>avanzada</b> (antes de la de entrada), <b>entrada</b>, <b>salida</b>, <b>interior</b>, <b>protección</b> (aguja en plena vía), <b>intermedia</b> (en BA, entre salida y avanzada siguiente) y de <b>Paso a Nivel</b>."
+    ], k: "Orden de llegada: preavanzada → avanzada → entrada → (estación) → salida." },
+    { t: "Marcha a la vista y marcha de maniobras", p: [
+      "<b>Marcha a la vista</b>: avanzar regulando la velocidad según la vía que se ve, para poder parar ante cualquier obstáculo o señal de parada. No tiene una cifra fija.",
+      "<b>Marcha de maniobras</b>: con prudencia, sin pasar de <b>30 km/h</b> si la locomotora tira del tren o de <b>20 km/h</b> si lo empuja."
+    ], k: "Maniobras: 30 tirando, 20 empujando." },
+    { t: "Paradas y detenciones", p: [
+      "Parada <b>prescrita</b> (en la marcha) o <b>eventual</b>. Si se notifica tras salir de origen, pasa a ser prescrita.",
+      "Por duración: <b>momentánea</b> u <b>ocasional</b>. Por función: <b>comercial</b> (suben y bajan), <b>restringida</b> (solo bajan; puede salir con adelanto) y <b>técnica</b> (cruces, adelantamientos, cambios de máquina…).",
+      "<b>Detención accidental</b>: la hace el maquinista por iniciativa propia en plena vía o por anormalidad. <b>Detención inmediata</b>: freno de emergencia ante peligro inminente."
+    ], k: "Restringida = «restringida a bajar»." },
+    { t: "Orden de marcha", p: [
+      "Es el conjunto de indicaciones para que un tren salga o pase por una estación. Normalmente la da la <b>señal de salida</b> (basta con que no ordene parada).",
+      "Se completa con la señal de <b>paso</b> (trenes directos) o <b>marche el tren</b> (trenes parados) cuando: se va a un trayecto con <b>BT</b>, con <b>BTV a contravía</b>, o si la señal de salida afecta a más de una vía.",
+      "Sin señal de salida, la orden la da la señal de «marche el tren».",
+      "Se invalida si: un tren directo queda detenido en la estación, un tren parado no puede salir enseguida, o falta la señal de paso, cambia de golpe la señal de salida, etc."
+    ], k: "Directo → señal de paso. Parado → marche el tren." },
+    { t: "Velocidades y tipos de tren", p: [
+      "<b>Velocidad máxima</b>: la que no se debe exceder. Tolerancia: hasta <b>5 km/h</b> durante no más de <b>20 segundos</b>.",
+      "Si coinciden varias limitaciones, se cumple la <b>más restrictiva</b>.",
+      "Tipo de tren: un número (velocidad máxima, múltiplo de 10) y una letra según la aceleración centrífuga sin compensar que admite: <b>N, A, B, C, D</b> (de menos a más). Material de tipo superior puede ir en trenes de tipo inferior, no al revés."
+    ], k: "5 km/h y 20 segundos de margen." },
+    { t: "Sentido de circulación y bloqueo", p: [
+      "Vía doble: pares por la vía par, impares por la impar. Vías <b>banalizadas</b>: cada una es como una vía única independiente.",
+      "<b>Contravía</b>: un tren par por la vía impar (o al revés) con BTV.",
+      "Bloqueos nominales: BT, BLA (BLAU, BLAD, BLAB), BA (BAU, BAD, BAB), BSL y BCA. Supletorio: <b>BT</b>, cuando fallan los nominales.",
+      "Cómo se asegura: en <b>BT</b> con telefonemas (petición, concesión y aviso de llegada); en <b>BLA, BSL y BA</b> con las señales; en <b>BCA</b> con la señalización en cabina.",
+      "Cantón libre: no hay EVB establecida <b>y</b> el último tren lo ha liberado del todo."
+    ], k: "El BT es el «plan B» de todos los bloqueos." },
+    { t: "Frenos y pruebas de freno", p: [
+      "Todos los trenes (salvo autopropulsados) llevan <b>freno automático por aire comprimido</b>. Cabeza y cola siempre con freno útil.",
+      "El freno automático apretado al máximo no pierde eficacia hasta pasados al menos <b>120 minutos</b>.",
+      "<b>Freno de estacionamiento</b>: si se separa la locomotora, si no se puede asegurar con el automático o si queda un corte fraccionado en plena vía.",
+      "Pruebas: <b>completa</b> (antes de salir del origen), <b>parcial</b> (al agregar vehículos) y <b>de continuidad</b> (al agregar locomotora por cola, segregar vehículos o interrumpir la TFA)."
+    ], k: "Completa = origen. Parcial = agrego. Continuidad = quito o corto." },
+    { t: "Trabajos en la vía y estaciones intermitentes", p: [
+      "Sistemas de trabajos: <b>interrupción de la circulación</b> (por intervalo horario, programado o por anormalidad) y <b>liberación por tiempo</b> (sin cortar, en un hueco sin trenes que garantiza el Responsable de Circulación).",
+      "Estación intermitente: no interviene siempre en el bloqueo. Abierta cuando interviene, cerrada cuando no.",
+      "<b>AC</b> permite circular estando cerrada si: señales que permitan el paso, agujas encerrojadas y comunicación directa entre las colaterales abiertas. <b>NC</b> no permite trenes ni trabajos estando cerrada."
+    ], k: "Interrupción = se corta. Liberación por tiempo = se aprovecha un hueco." }
+  ],
+  preguntas: [
+    { p: "La señal situada delante de la señal avanzada en líneas con BLA a más de 160 km/h es la…", o: ["Señal de protección", "Señal preavanzada", "Señal intermedia", "Señal de entrada"], c: 1, e: "La preavanzada va delante de la avanzada en líneas con BLA y velocidades superiores a 160 km/h.", r: "RCF 1.5.1.1 (3)" },
+    { p: "La señal situada delante de una aguja en plena vía para protegerla es la…", o: ["Señal de retroceso", "Señal de protección", "Señal de liberación", "Señal de maniobras"], c: 1, e: "Señal de protección: delante de una aguja en plena vía.", r: "RCF 1.5.1.1 (3)" },
+    { p: "En líneas con BA, la señal situada entre la señal de salida de una estación y la avanzada siguiente es la…", o: ["Señal intermedia", "Señal preavanzada", "Señal de protección", "Señal de salida interior"], c: 0, e: "Es la señal intermedia, que también puede hacer de señal de protección.", r: "RCF 1.5.1.1 (3)" },
+    { p: "Las agujas situadas entre las señales de entrada de dos estaciones colaterales se llaman…", o: ["Agujas de entrada", "Agujas de salida", "Agujas de plena vía", "Agujas de retroceso"], c: 2, e: "Son agujas de plena vía.", r: "RCF 1.5.1.1 (4)" },
+    { p: "En marcha de maniobras, con la locomotora empujando el tren, no se debe exceder:", o: ["10 km/h", "20 km/h", "30 km/h", "40 km/h"], c: 1, e: "30 km/h tirando y 20 km/h empujando.", r: "RCF 1.5.1.4 (2)" },
+    { p: "En marcha de maniobras, con la locomotora tirando del tren, la velocidad máxima es:", o: ["20 km/h", "25 km/h", "30 km/h", "40 km/h"], c: 2, e: "30 km/h tirando.", r: "RCF 1.5.1.4 (2)" },
+    { p: "La marcha a la vista obliga al maquinista a…", o: ["No superar 40 km/h", "Regular la velocidad según la vía que ve para poder parar ante un obstáculo o señal de parada", "Parar en cada señal", "Circular a 30 km/h"], c: 1, e: "No tiene cifra fija: regula según la longitud de vía que visualiza.", r: "RCF 1.5.1.4 (1)" },
+    { p: "Los trenes con número par circulan…", o: ["Siempre por la vía de la derecha", "Siempre en un mismo sentido, según la paridad de la línea", "Solo de noche", "En ambos sentidos"], c: 1, e: "Pares en un sentido e impares en el contrario, según la paridad definida en cada línea.", r: "RCF 1.5.1.5" },
+    { p: "La parada comercial que tiene por objeto solo la bajada de viajeros se llama…", o: ["Momentánea", "Técnica", "Restringida", "Ocasional"], c: 2, e: "Parada restringida: solo bajada. El tren puede salir con adelanto.", r: "RCF 1.5.1.6" },
+    { p: "Una parada notificada al maquinista después de salir de la estación de origen se considera…", o: ["Eventual", "Prescrita desde su notificación", "Accidental", "Técnica"], c: 1, e: "Tiene la consideración de prescrita desde el momento de su notificación.", r: "RCF 1.5.1.6" },
+    { p: "La detención que hace el maquinista con el freno de emergencia para evitar un peligro inminente es la…", o: ["Detención accidental", "Detención inmediata", "Parada técnica", "Parada momentánea"], c: 1, e: "Detención inmediata = freno de emergencia ante peligro inminente.", r: "RCF 1.5.1.7" },
+    { p: "Normalmente, la orden de marcha se da con…", o: ["La señal de paso", "La orden de la señal de salida", "Un telefonema", "El silbato del maquinista"], c: 1, e: "Se da con la señal de salida, si existe: basta que no ordene parada.", r: "RCF 1.5.1.8" },
+    { p: "¿En cuál de estos casos se complementa la orden de marcha con la señal de paso o de marche el tren?", o: ["Hacia un trayecto con BA", "Hacia un trayecto con BT", "Siempre en vía doble", "Solo de noche"], c: 1, e: "Hacia un trayecto con BT, con BTV a contravía o si la señal de salida afecta a varias vías.", r: "RCF 1.5.1.8" },
+    { p: "Si la vía no dispone de señal de salida, la orden de marcha la constituye…", o: ["La señal indicadora de salida", "La señal de marche el tren", "La señal de paso", "Un telefonema del PM"], c: 1, e: "Sin señal de salida, la orden de marcha es la señal de «marche el tren».", r: "RCF 1.5.1.8 (3)" },
+    { p: "¿Cuándo queda invalidada la orden de marcha?", o: ["Cuando el tren lleva retraso", "Cuando un tren directo queda detenido en una estación", "Cuando cambia de maquinista en ruta", "Cuando el tren supera los 120 km/h"], c: 1, e: "Entre otros casos: tren directo detenido en la estación o tren parado que no sale enseguida.", r: "RCF 1.5.1.9" },
+    { p: "Margen de tolerancia sobre la velocidad máxima:", o: ["Hasta 5 km/h durante no más de 20 segundos", "Hasta 10 km/h durante 10 segundos", "Hasta 5 km/h durante 1 minuto", "No hay tolerancia"], c: 0, e: "Hasta 5 km/h durante no más de 20 segundos; por encima es rebase.", r: "RCF 1.5.1.10" },
+    { p: "Si a un tren le afectan en un punto varias limitaciones de velocidad, el maquinista cumplirá…", o: ["La última recibida", "La de la señal fija", "La más restrictiva", "La del Libro de Itinerarios"], c: 2, e: "Siempre la más restrictiva.", r: "RCF 1.5.1.10" },
+    { p: "En el código de tipo de tren, el número indica…", o: ["La longitud", "La velocidad máxima en km/h, en múltiplos de 10", "El número de vehículos", "La masa"], c: 1, e: "El número es la velocidad máxima en las condiciones más favorables, múltiplo de 10.", r: "RCF 1.5.1.11" },
+    { p: "El tren de tipo normal (N o solo número) es el que…", o: ["Admite mayores velocidades en curva", "Admite menores velocidades en curva", "Solo circula en vía doble", "Va siempre con ERTMS"], c: 1, e: "El tipo N es el que admite menores velocidades en curvas.", r: "RCF 1.5.1.11" },
+    { p: "Las vías banalizadas se consideran…", o: ["Vías dobles con sentido fijo", "Vías únicas independientes", "Vías de servicio", "Vías de apartado"], c: 1, e: "A todos los efectos, vías únicas independientes: se circula en ambos sentidos.", r: "RCF 1.5.1.12" },
+    { p: "Con banalización temporal de vía, ¿qué es circular a contravía?", o: ["Circular sin bloqueo", "La marcha de un tren par por la vía impar o viceversa", "Circular por la izquierda", "Circular sin señales"], c: 1, e: "Contravía: tren par por vía impar o viceversa.", r: "RCF 1.5.1.12 (4)" },
+    { p: "El sistema de bloqueo supletorio es el…", o: ["BA", "BLA", "BT", "BCA"], c: 2, e: "El Bloqueo Telefónico se usa como supletorio cuando no funcionan los nominales.", r: "RCF 1.5.1.13" },
+    { p: "En BT, el bloqueo se asegura…", o: ["Con las señales", "Con la señalización en cabina", "Con la petición, concesión de vía y aviso de llegada por telefonemas", "Con el CTC"], c: 2, e: "En BT, mediante telefonemas de petición, concesión y aviso de llegada.", r: "RCF 1.5.1.14" },
+    { p: "En BA, el cantón de bloqueo es la parte de vía comprendida entre…", o: ["Dos estaciones colaterales abiertas", "Dos señales consecutivas de bloqueo", "Dos pantallas de LZB", "Dos pasos a nivel"], c: 1, e: "En BA, entre dos señales consecutivas de bloqueo. En BT y BLA, entre dos estaciones colaterales abiertas.", r: "RCF 1.5.1.13 (5)" },
+    { p: "Un cantón se considera libre cuando…", o: ["Lo dice el maquinista", "No hay EVB establecida y el último tren lo ha liberado totalmente", "Han pasado 10 minutos", "La señal está en verde"], c: 1, e: "Deben darse las dos condiciones: sin EVB y liberado por el último tren.", r: "RCF 1.5.1.13 (6)" },
+    { p: "La conducción en la que el sistema realiza las paradas comerciales programadas sin intervención del maquinista es la…", o: ["Manual", "Asistida", "Automática", "Supervisada"], c: 2, e: "La automática efectúa las paradas comerciales; la asistida no las gestiona.", r: "RCF 1.5.1.15" },
+    { p: "El freno automático apretado al máximo no perderá su eficacia hasta pasados como mínimo:", o: ["30 minutos", "60 minutos", "120 minutos", "240 minutos"], c: 2, e: "Mínimo 120 minutos desde su aplicación.", r: "RCF 1.5.1.19" },
+    { p: "La prueba de freno que se hace antes de salir de una estación donde se agregan vehículos es la…", o: ["Completa", "Parcial", "De continuidad", "De estanqueidad"], c: 1, e: "Parcial al agregar; completa en origen; de continuidad al segregar o agregar locomotora por cola.", r: "RCF 1.5.1.21" },
+    { p: "Sistema de trabajos en que se aprovecha un intervalo libre de trenes, sin interrumpir la circulación:", o: ["Interrupción por intervalo programado", "Liberación por tiempo", "Interrupción por anormalidad", "EVB"], c: 1, e: "Liberación por tiempo: el Responsable de Circulación garantiza el hueco.", r: "RCF 1.5.1.17" },
+    { p: "Una estación intermitente NC, mientras está cerrada…", o: ["Permite circular a 30 km/h", "No permite la circulación de trenes ni la realización de trabajos", "Permite solo mercancías", "Funciona como AC de noche"], c: 1, e: "Las NC no permiten trenes ni trabajos mientras están cerradas.", r: "RCF 1.5.1.16" }
+  ]
+}
+);
+
+</script>
+<script>
+window.TEMAS = window.TEMAS || [];
+window.TEMAS.push(
+{
+  id: "rcf3", bloque: "especifico", corto: "RCF · Señales",
+  titulo: "RCF Libro 2 · Señales ferroviarias",
+  fuente: "Reglamento de Circulación Ferroviaria, Libro 2, cap. 1",
+  lecciones: [
+    { t: "Reglas generales de las señales", p: [
+      "Varias señales en un mismo sitio: si sus órdenes son compatibles, se cumplen <b>todas</b>; si se contradicen, la <b>más restrictiva</b>.",
+      "Si <b>falta una señal fija</b> donde debería estar: se actúa como si diera la <b>orden más restrictiva</b>.",
+      "En vía doble, las señales van en el <b>lado exterior</b> de cada vía (o encima). Una señal puede afectar como mucho a <b>3 vías</b>, con flechas.",
+      "Señal fuera de servicio: se desmonta cuanto antes y, mientras tanto, se tapa. Las balizas se retiran o se tapan con chapa «cubrebalizas»."
+    ], k: "¿Dudas o falta la señal? Lo más restrictivo." },
+    { t: "Señales fundamentales: de verde a rojo", p: [
+      "<b>Vía libre</b>: circular normalmente si nada se opone.",
+      "<b>Vía libre condicional</b>: no pasar de <b>160 km/h</b> por la señal siguiente, salvo que esta ordene vía libre.",
+      "<b>Anuncio de precaución</b>: no pasar de <b>30 km/h</b> (o el número de la pantalla) por las agujas después de la señal siguiente.",
+      "<b>Preanuncio de parada</b>: no pasar por la señal siguiente de la velocidad que marque la pantalla.",
+      "<b>Anuncio de parada</b>: ponerse en condiciones de parar ante la señal siguiente, el piquete de salida o un final de vía.",
+      "<b>Anuncio de parada inmediata</b>: lo mismo, pero a <b>corta distancia</b>.",
+      "<b>Parada</b>: parar ante la señal <b>sin rebasarla</b>."
+    ], k: "160 en condicional, 30 en precaución." },
+    { t: "La señal de parada con letra «P»", p: [
+      "Si la señal en parada lleva una <b>P</b> en el mástil, tras parar se espera <b>3 minutos</b>.",
+      "Si sigue igual: reanudar en <b>marcha a la vista</b> sin pasar de <b>40 km/h</b> hasta la siguiente señal fundamental, y obedecer lo que esta ordene.",
+      "Si aparece un tren delante, detenerse a unos <b>50 metros</b> de él. Agujas tras la señal siguiente: máximo <b>30 km/h</b>.",
+      "No hace falta esperar los 3 minutos si son medios de socorro o reconocimiento, o si el Responsable de Circulación lo ha indicado."
+    ], k: "P = Paciencia: 3 minutos, luego 40 km/h a la vista." },
+    { t: "Rebase y movimiento autorizado", p: [
+      "<b>Rebase autorizado</b> (tren): parar ante la señal y seguir en <b>marcha de maniobras</b> hasta el punto de estacionamiento, la señal siguiente o el vehículo estacionado.",
+      "<b>Movimiento autorizado</b>: tren parado → marcha de maniobras hasta la señal siguiente. Tren en movimiento → continuar normalmente.",
+      "A una maniobra, ninguna de las dos le autoriza a ir hasta la estación siguiente."
+    ], k: "Rebase autorizado: primero paro, luego maniobras." },
+    { t: "Señales de Paso a Nivel", p: [
+      "<b>PN protegido</b>: luz blanca <b>fija</b> → circular normalmente. Luz blanca <b>a destellos</b> → circular normalmente e <b>informar enseguida</b> al Responsable de Circulación.",
+      "Si después de la señal y antes del PN se ha ido a ≤ <b>40 km/h</b>, ha habido una detención accidental o una parada de más de <b>2 minutos</b>: actuar como si el PN estuviera <b>sin protección</b>.",
+      "<b>PN sin protección</b>: ponerse en condiciones de parar ante el PN y no pasarlo hasta asegurarse de que no hay nadie cruzando. No se recupera la marcha normal hasta que el primer vehículo lo rebase. Se informa enseguida.",
+      "Anuncio de velocidad máxima por PN: no pasar de <b>155 km/h</b> por el PN."
+    ], k: "Fija = bien. Destellos = bien, pero avisa." },
+    { t: "Señales indicadoras", p: [
+      "<b>Indicadora de entrada</b>: itinerario por vía <b>directa</b> o <b>desviada</b>.",
+      "<b>Indicadora de salida</b>: se pone cuando la señal de salida <b>no se ve</b> desde donde para el tren. No afecta a las maniobras.",
+      "<b>Indicadora de posición de agujas</b>: vía desviada → no pasar de la velocidad de la pantalla por las agujas (de punta o de talón). Vía equivocada → <b>detención inmediata</b>.",
+      "<b>Comprobación de acoplamiento de agujas</b> apagado: en estación abierta, circular normal e informar; en estación cerrada AC, parar ante la aguja y comprobarla.",
+      "<b>Pantallas de proximidad</b>: delante de las avanzadas. En R.A.M. van cada <b>100 m</b>. La pantalla de PN se pone si la señal de PN no se ve a <b>300 m</b>.",
+      "<b>Piquete de entrevías</b>: hasta dónde pueden circular dos vías a la vez sin estorbarse."
+    ], k: "La indicadora de salida existe porque no ves la de salida." },
+    { t: "Velocidad máxima y limitaciones temporales", p: [
+      "Una reducción se señaliza con 2 o 3 señales: <b>preanuncio</b> (solo si Vmáx > 160 en convencional; ordena 160), <b>anuncio</b> y <b>velocidad máxima</b>. Un aumento: una sola señal.",
+      "Las velocidades se expresan siempre en <b>múltiplos de 5</b>. Estas señales no las cambian las fundamentales.",
+      "Con tipos N, A y B: tres señales una sobre otra (arriba N, en medio A, abajo B).",
+      "<b>LTV</b> (limitación temporal): preanuncio, anuncio, limitación y <b>fin</b>. La marcha normal se reanuda cuando el <b>último vehículo</b> rebasa el fin.",
+      "LTV con dos números: arriba <b>mercancías</b>, abajo los demás (fig. 41A). Si no está señalizada, la notificación lleva «<b>SIN SEÑALIZAR</b>»."
+    ], k: "Fin de LTV: cuenta el último vagón, no el primero." },
+    { t: "Señales portátiles y de los trenes", p: [
+      "<b>Parada</b> portátil: detención inmediata. En urgencia, cualquier objeto o luz agitados.",
+      "Si en plena vía no hay nadie junto a la señal: avisar y seguir en marcha a la vista a ≤ <b>40 km/h</b>. Tras <b>1.500 m</b> sin encontrar a nadie ni estación abierta, marcha normal.",
+      "<b>Marche el tren</b>: banderín rojo enrollado o linterna verde, gorra roja, posición del Responsable de Circulación y toque largo de silbato de dos sonidos.",
+      "<b>Señal de paso</b>: para trenes directos. Si falta cuando debe darse → <b>detención inmediata</b>.",
+      "Cabeza: dos focos blancos de gran intensidad y tres luces de posición en triángulo. Cola de viajeros: <b>T2A</b>.",
+      "<b>Señal de alarma</b>: <b>3 grupos de 3 toques breves</b> y apagar y encender los focos. Ordena la detención inmediata de todos los trenes y maniobras."
+    ], k: "Alarma = 3 × 3. Parada sin nadie = 40 km/h y 1.500 m." }
+  ],
+  preguntas: [
+    { p: "Si en un mismo lugar hay varias señales con órdenes contradictorias, se cumplirá…", o: ["La más alta", "La más restrictiva", "La fundamental", "La que esté a la derecha"], c: 1, e: "Compatibles: todas. Contradictorias: la más restrictiva.", r: "RCF 2.1.1.3" },
+    { p: "La falta de una señal fija en el lugar en que deba ser presentada ordena al maquinista…", o: ["Circular normalmente", "Proceder como si diera la orden más restrictiva", "Parar y pedir instrucciones", "Reducir a 30 km/h"], c: 1, e: "Se actúa como si diera la orden más restrictiva.", r: "RCF 2.1.1.8" },
+    { p: "En vía doble, las señales fijas se instalan…", o: ["En el lado del entreeje", "En el lado exterior de cada vía o en su vertical", "Siempre a la izquierda", "Entre las dos vías"], c: 1, e: "En el lado exterior (opuesto al entreeje) o en la vertical de cada vía.", r: "RCF 2.1.1.4" },
+    { p: "En circunstancias especiales, una señal puede dar indicaciones como máximo a…", o: ["2 vías", "3 vías", "4 vías", "Todas las de la estación"], c: 1, e: "Hasta un máximo de tres vías, con flechas.", r: "RCF 2.1.1.4 (5)" },
+    { p: "La señal de vía libre condicional ordena no exceder, al pasar por la señal siguiente…", o: ["120 km/h", "140 km/h", "160 km/h", "200 km/h"], c: 2, e: "160 km/h por la señal siguiente, salvo que esta ordene vía libre.", r: "RCF 2.1.2.2" },
+    { p: "La señal de anuncio de precaución (FF3A) ordena no exceder… al paso por las agujas situadas tras la señal siguiente:", o: ["20 km/h", "30 km/h", "40 km/h", "60 km/h"], c: 1, e: "30 km/h, o la velocidad de la pantalla en FF3B y FF3C.", r: "RCF 2.1.2.3" },
+    { p: "En el anuncio de precaución, la flecha indica…", o: ["La vía de salida", "La dirección del desvío", "Que hay un paso a nivel", "El sentido de la marcha"], c: 1, e: "La flecha indica la dirección del desvío, a derecha o izquierda.", r: "RCF 2.1.2.3 (3)" },
+    { p: "La señal de anuncio de parada ordena…", o: ["Parar inmediatamente", "Ponerse en condiciones de parar ante la señal siguiente, el piquete de salida o un final de vía", "No exceder 30 km/h", "Circular a la vista"], c: 1, e: "Es ponerse en condiciones de parar, no parar ya.", r: "RCF 2.1.2.5" },
+    { p: "La diferencia del anuncio de parada inmediata respecto al anuncio de parada es que la señal siguiente o el final de vía están…", o: ["A más de 1 km", "A corta distancia", "En otra estación", "En plena vía"], c: 1, e: "En el anuncio de parada inmediata están a corta distancia.", r: "RCF 2.1.2.6" },
+    { p: "Con una señal en parada con letra «P», si sigue igual, el maquinista puede reanudar la marcha tras…", o: ["1 minuto", "2 minutos", "3 minutos", "5 minutos"], c: 2, e: "Transcurridos tres minutos desde la parada, si nada se opone.", r: "RCF 2.1.2.7" },
+    { p: "Tras rebasar una señal de parada con «P» pasados los 3 minutos, la velocidad máxima es:", o: ["30 km/h", "40 km/h", "50 km/h", "60 km/h"], c: 1, e: "Marcha a la vista sin exceder 40 km/h hasta la siguiente señal fundamental.", r: "RCF 2.1.2.7" },
+    { p: "En el caso anterior, si encuentra un tren delante antes de la señal siguiente, se detendrá a unos…", o: ["10 metros", "25 metros", "50 metros", "100 metros"], c: 2, e: "Se detendrá a unos 50 metros de este.", r: "RCF 2.1.2.7" },
+    { p: "Con rebase autorizado, un tren debe…", o: ["Pasar sin parar a 40 km/h", "Parar ante la señal y reanudar con marcha de maniobras", "Esperar 3 minutos", "Pedir un BAR"], c: 1, e: "Parar y seguir con marcha de maniobras (con FF8A, igual pero sin parar).", r: "RCF 2.1.2.9" },
+    { p: "La señal de movimiento autorizado, a un tren en movimiento, le ordena…", o: ["Parar", "Continuar normalmente si nada se opone", "Marcha de maniobras", "Marcha a la vista"], c: 1, e: "Tren en movimiento: continuar normalmente. Tren parado: marcha de maniobras hasta la señal siguiente.", r: "RCF 2.1.2.10" },
+    { p: "La señal de PN protegido con luz blanca a destellos ordena…", o: ["Parar ante el PN", "Circular normalmente e informar inmediatamente del estado de la señal", "Circular a 40 km/h", "Silbar y reducir a 30 km/h"], c: 1, e: "Circular normalmente e informar enseguida al Responsable de Circulación.", r: "RCF 2.1.2.11" },
+    { p: "Tras rebasar una señal de PN protegido, se actuará como si estuviera sin protección si antes del PN se ha hecho una parada prescrita superior a…", o: ["1 minuto", "2 minutos", "3 minutos", "5 minutos"], c: 1, e: "También si se ha ido a ≤ 40 km/h o ha habido una detención accidental.", r: "RCF 2.1.2.11 (2)" },
+    { p: "Con la señal de PN sin protección, la marcha normal no se reanuda hasta que…", o: ["Pasen 3 minutos", "El primer vehículo haya rebasado el PN", "El último vehículo haya rebasado el PN", "Lo autorice el PM"], c: 1, e: "Hasta que el primer vehículo haya rebasado el PN.", r: "RCF 2.1.2.12" },
+    { p: "La señal indicadora de salida se instala cuando…", o: ["Hay varias vías", "La señal de salida no es visible desde el punto normal de estacionamiento", "Hay un paso a nivel", "La estación es intermitente"], c: 1, e: "Se instala cuando no se ve la señal de salida. No afecta a las maniobras.", r: "RCF 2.1.3.2" },
+    { p: "Una indicadora de posición de agujas que muestra una vía distinta a la que debe seguir el tren ordena…", o: ["Reducir a 30 km/h", "Detención inmediata", "Avisar en la siguiente estación", "Marcha a la vista"], c: 1, e: "Vía distinta a la que debe seguir: detención inmediata.", r: "RCF 2.1.3.4" },
+    { p: "El indicador de comprobación de acoplamiento de agujas apagado, en una estación cerrada AC, ordena…", o: ["Circular normalmente", "Parar ante la aguja y reanudar tras comprobar que está bien dispuesta", "Retroceder", "Pedir autorización al PM"], c: 1, e: "En estación abierta, se considera inexistente y se informa; en cerrada AC, parar y comprobar.", r: "RCF 2.1.3.5" },
+    { p: "En R.A.M., la distancia entre pantallas de proximidad es de…", o: ["50 m", "100 m", "200 m", "300 m"], c: 1, e: "En R.A.M. es de 100 metros.", r: "RCF 2.1.3.6 (6)" },
+    { p: "La pantalla de Paso a Nivel (FI6D) se instala cuando la señal de protección del PN no es visible a…", o: ["100 m", "200 m", "300 m", "500 m"], c: 2, e: "Cuando no sea visible a la distancia de 300 metros.", r: "RCF 2.1.3.6 (7)" },
+    { p: "El piquete de entrevías indica…", o: ["El final de la estación", "Hasta dónde es compatible la circulación simultánea por dos vías", "El punto kilométrico", "Dónde parar en el andén"], c: 1, e: "Se instala al inicio de la convergencia entre dos vías.", r: "RCF 2.1.3.8" },
+    { p: "En los postes kilométricos tipo FI10, el fondo azul indica que el punto está en…", o: ["Una vía de apartado", "Una vía general", "Un ramal", "Una estación"], c: 1, e: "Fondo azul: vía general. Fondo blanco: vía de apartado o ramal.", r: "RCF 2.1.3.9" },
+    { p: "Los valores de las señales de velocidad máxima se expresan siempre en…", o: ["Múltiplos de 10", "Múltiplos de 5", "Cualquier número", "Múltiplos de 20"], c: 1, e: "Siempre en múltiplos de 5.", r: "RCF 2.1.4.6 (1)" },
+    { p: "La señal de preanuncio de velocidad máxima ordena no exceder… al pasar por la señal de anuncio:", o: ["120 km/h", "140 km/h", "160 km/h", "200 km/h"], c: 2, e: "160 km/h; solo existe en tramos con Vmáx > 160 km/h en líneas convencionales.", r: "RCF 2.1.4.2" },
+    { p: "Un aumento de la velocidad máxima se señaliza en la vía con…", o: ["Dos señales", "Tres señales", "Una única señal de velocidad máxima", "Un cartelón"], c: 2, e: "Basta una sola señal de velocidad máxima (FVM2A).", r: "RCF 2.1.4.1 (4)" },
+    { p: "Con tres señales de velocidad máxima una sobre otra para trenes N, A y B, la superior afecta a…", o: ["Tipo B", "Tipo A", "Tipo N", "Tipo D"], c: 2, e: "Arriba tipo N, en medio tipo A, abajo tipo B.", r: "RCF 2.1.4.6 (4)" },
+    { p: "El anuncio de velocidad máxima por paso a nivel ordena no exceder… por el PN:", o: ["120 km/h", "140 km/h", "155 km/h", "160 km/h"], c: 2, e: "155 km/h hasta que el primer vehículo haya rebasado el PN.", r: "RCF 2.1.4.5" },
+    { p: "Con la señal de fin de limitación temporal de velocidad, como norma general se reanuda la marcha normal cuando…", o: ["La rebasa el primer vehículo", "La rebasa el último vehículo", "Pasan 2 minutos", "Lo indica el PM"], c: 1, e: "Cuando el último vehículo la ha rebasado (el primero solo si el AI lo indica).", r: "RCF 2.1.5.5" },
+    { p: "En una señal de LTV con dos números (figura 41A), el número de arriba afecta a…", o: ["Los automotores", "Los trenes de viajeros", "Los trenes de mercancías", "Las locomotoras aisladas"], c: 2, e: "Arriba mercancías; abajo los demás trenes.", r: "RCF 2.1.5.6 (2)" },
+    { p: "Si una LTV no está señalizada, la notificación al maquinista se amplía con la nota…", o: ["«PRECAUCIÓN»", "«SIN SEÑALIZAR»", "«URGENTE»", "«LTV PROVISIONAL»"], c: 1, e: "Se añade la nota «SIN SEÑALIZAR».", r: "RCF 2.1.5.7" },
+    { p: "Si el final de una limitación coincide con el principio de otra diferente…", o: ["Se ponen dos señales de fin", "Se prescinde de la señal de fin de la primera", "Se anulan las dos", "Se para el tren"], c: 1, e: "Solo se señaliza el final de la última limitación.", r: "RCF 2.1.5.8 (2)" },
+    { p: "La señal portátil de parada ordena…", o: ["Reducir la velocidad", "Detención inmediata", "Marcha a la vista", "Parar en la siguiente estación"], c: 1, e: "Detención inmediata. En urgencia, cualquier objeto o luz vivamente agitados.", r: "RCF 2.1.6.1" },
+    { p: "Detenido en plena vía por una señal de parada portátil sin nadie al lado, tras avisar, el maquinista avanza a la vista sin exceder… y, si tras… no encuentra a nadie, reanuda la marcha normal:", o: ["30 km/h y 1.000 m", "40 km/h y 1.500 m", "40 km/h y 2.000 m", "20 km/h y 500 m"], c: 1, e: "40 km/h y 1.500 m sin encontrar a la persona ni una estación abierta.", r: "RCF 2.1.6.1 (4)" },
+    { p: "¿Qué elemento NO forma parte de la señal de marche el tren?", o: ["Banderín rojo enrollado o linterna verde", "Gorra roja reglamentaria", "Toque prolongado de silbato de dos sonidos", "Banderín amarillo desplegado"], c: 3, e: "Banderín rojo enrollado o linterna verde, gorra roja, posición del Responsable de Circulación y silbato.", r: "RCF 2.1.6.2 (4)" },
+    { p: "Si el maquinista no percibe con claridad la señal de marche el tren…", o: ["Sale igualmente", "Reclama su presentación con la señal de atención especial", "Llama al PM", "Espera 3 minutos"], c: 1, e: "Da la señal de atención especial y el Responsable de Circulación la repite acercándose a la cabina.", r: "RCF 2.1.6.2 (5 y 6)" },
+    { p: "La falta de la señal de paso, cuando procede presentarla, ordena…", o: ["Continuar a 30 km/h", "Detención inmediata", "Marcha a la vista", "Nada, no es obligatoria"], c: 1, e: "Ordena la detención inmediata.", r: "RCF 2.1.6.3 (2)" },
+    { p: "En vía doble, con paso simultáneo de dos trenes, el Responsable de Circulación se sitúa junto a la vía del tren…", o: ["Más largo", "Más corto", "Más rápido", "De viajeros"], c: 1, e: "Junto a la vía del tren más corto, para comprobar que ambos circulan completos.", r: "RCF 2.1.6.3 (6)" },
+    { p: "Las luces de posición de cabeza de un tren son…", o: ["Dos luces blancas a la misma altura", "Tres luces en triángulo isósceles", "Una luz roja y dos blancas", "Cuatro luces en cuadrado"], c: 1, e: "Tres luces dispuestas en triángulo isósceles; además, dos focos de gran intensidad.", r: "RCF 2.1.7.1" },
+    { p: "Los trenes de viajeros llevarán en cola la señal…", o: ["T1A", "T2A", "T3A", "T4A"], c: 1, e: "Viajeros: T2A. Mercancías: T2A o T3A (solo T2A en líneas con BT o bloqueo eléctrico manual).", r: "RCF 2.1.7.2" },
+    { p: "La señal de alarma está constituida por…", o: ["Un toque largo de silbato", "3 grupos de 3 toques breves y apagado y encendido repetido del alumbrado", "2 toques largos", "Luz roja intermitente"], c: 1, e: "3 grupos de 3 toques breves, más apagar y encender los focos de gran intensidad.", r: "RCF 2.1.7.4" },
+    { p: "La señal de alarma ordena…", o: ["Reducir a 40 km/h", "La detención inmediata de todos los trenes y maniobras en movimiento", "Avisar al PM", "Encender las luces"], c: 1, e: "Detención inmediata de todos los trenes y maniobras que estén en movimiento.", r: "RCF 2.1.7.4 (3)" }
+  ]
+},
+{
+  id: "fom", bloque: "especifico", corto: "Títulos habilitantes",
+  titulo: "Orden FOM/2872/2010 · Títulos habilitantes",
+  fuente: "Orden FOM/2872/2010 (títulos habilitantes y centros homologados)",
+  lecciones: [
+    { t: "Qué regula esta orden", p: [
+      "Las condiciones para obtener la <b>licencia y los certificados de conducción</b> y las <b>habilitaciones</b> para funciones de seguridad en la circulación en la RFIG.",
+      "También el régimen de los <b>centros homologados de formación</b> y de <b>reconocimiento médico</b>. La homologación la da la <b>Dirección General de Infraestructuras Ferroviarias</b>.",
+      "No establece la clasificación laboral de los trabajadores: solo las competencias profesionales."
+    ], k: "Orden de los «carnés» del ferrocarril." },
+    { t: "Los 5 grupos de personal", p: [
+      "a) <b>Circulación</b> · b) <b>Infraestructura</b> · c) <b>Operaciones del tren</b> · d) <b>Conducción</b> (maquinista) · e) <b>Control del mantenimiento de material rodante</b>.",
+      "Circulación e infraestructura: habilitación otorgada por el <b>Administrador de Infraestructuras</b>.",
+      "Maquinista: <b>licencia</b> (la da la Dirección General de Infraestructuras Ferroviarias) + <b>certificado(s)</b> (los da la empresa o el AI).",
+      "Para cualquier título hace falta antes el <b>certificado de aptitud psicofísica</b>."
+    ], k: "Circula · Infra · Opera · Conduce · Mantiene." },
+    { t: "Habilitaciones del personal de circulación", p: [
+      "Dos tipos: <b>responsable de circulación</b> y <b>auxiliar de circulación</b>.",
+      "Responsable de circulación: dirige la circulación de trenes y maniobras en una estación o en varias con CTC, y además puede hacer todo lo del auxiliar.",
+      "Auxiliar de circulación: siguiendo órdenes del responsable, acciona agujas y barreras de PN, hace maniobras y tareas complementarias.",
+      "Las concede el AI a propuesta de su <b>responsable de la seguridad en la circulación</b>."
+    ], k: "El responsable manda; el auxiliar ejecuta." },
+    { t: "Requisitos y validez", p: [
+      "Para acceder a la formación: <b>18 años</b>, al menos <b>ESO</b> y certificado de aptitud psicofísica (y castellano suficiente si no es tu idioma nativo).",
+      "Para <b>responsable de circulación</b>: Bachiller o Técnico de FP, o <b>4 años</b> de experiencia como auxiliar de circulación.",
+      "Las habilitaciones valen mientras se cumplan las condiciones. Curso de reciclaje al menos cada <b>3 años</b> y siempre que cambie la normativa.",
+      "Reconocimiento adicional si: accidente o incidente, alteraciones evidentes de salud, o más de <b>3 meses</b> de baja por enfermedad o accidente.",
+      "Certificado psicofísico (personal que no conduce): <b>5 años</b>; desde los 50, <b>3</b>; desde los 60, <b>1</b>. El de maquinista: <b>1 año</b>. La licencia de maquinista: <b>10 años</b>."
+    ], k: "18 años + ESO. Reciclaje cada 3 años. Médico: 5 → 3 → 1." }
+  ],
+  preguntas: [
+    { p: "¿Cuántos grupos de actividad de personal con funciones de seguridad establece la Orden FOM/2872/2010?", o: ["3", "4", "5", "6"], c: 2, e: "Circulación, infraestructura, operaciones del tren, conducción y control del mantenimiento de material rodante.", r: "Orden FOM/2872/2010, art. 2" },
+    { p: "La habilitación del personal de circulación la otorga…", o: ["La empresa ferroviaria", "El Administrador de Infraestructuras Ferroviarias", "La AESF", "El centro de formación"], c: 1, e: "La otorga el Administrador de Infraestructuras, a propuesta de su responsable de seguridad en la circulación.", r: "Arts. 3 y 6" },
+    { p: "La licencia de maquinista la expide…", o: ["La empresa ferroviaria", "El ADIF", "La Dirección General de Infraestructuras Ferroviarias", "El centro homologado"], c: 2, e: "La licencia la expide la Dirección General de Infraestructuras Ferroviarias; los certificados, la empresa o el AI.", r: "Arts. 3 y 31" },
+    { p: "Tipos de habilitación del personal de circulación:", o: ["Jefe y ayudante de estación", "Responsable de circulación y auxiliar de circulación", "Factor y guardagujas", "Operador y supervisor"], c: 1, e: "Son la de responsable de circulación y la de auxiliar de circulación.", r: "Art. 7" },
+    { p: "Accionar agujas y barreras de PN y hacer maniobras siguiendo órdenes del responsable de circulación corresponde a la habilitación de…", o: ["Responsable de circulación", "Auxiliar de circulación", "Personal de infraestructura", "Operaciones del tren"], c: 1, e: "Es lo que faculta la habilitación de auxiliar de circulación.", r: "Art. 7.3" },
+    { p: "Edad mínima para acceder a la formación de las habilitaciones de circulación:", o: ["16 años", "18 años", "20 años", "21 años"], c: 1, e: "Haber cumplido dieciocho años.", r: "Art. 8" },
+    { p: "Titulación mínima para acceder a la formación de auxiliar de circulación:", o: ["Graduado en ESO o equivalente", "Bachiller", "Técnico Superior", "Grado universitario"], c: 0, e: "ESO; para responsable de circulación, Bachiller o Técnico de FP (o 4 años como auxiliar).", r: "Art. 8.b" },
+    { p: "Sin Bachiller ni FP, para obtener la habilitación de responsable de circulación hace falta experiencia como auxiliar de al menos…", o: ["2 años", "3 años", "4 años", "5 años"], c: 2, e: "Al menos 4 años como auxiliar de circulación.", r: "Art. 8.b" },
+    { p: "Los titulares de habilitaciones de circulación deben hacer un curso de actualización y reciclaje al menos cada…", o: ["Año", "2 años", "3 años", "5 años"], c: 2, e: "Al menos cada tres años y siempre que haya cambios normativos.", r: "Art. 10.2" },
+    { p: "El personal de circulación debe pasar un reconocimiento adicional si ha estado de baja por enfermedad o accidente más de…", o: ["1 mes", "2 meses", "3 meses", "6 meses"], c: 2, e: "Más de tres meses, o tras un accidente laboral grave o muy grave.", r: "Art. 10.3" },
+    { p: "Validez general del certificado de aptitud psicofísica del personal ferroviario que no es de conducción, hasta los 50 años:", o: ["1 año", "3 años", "5 años", "10 años"], c: 2, e: "5 años; desde los 50, 3 años; desde los 60, 1 año.", r: "Art. 64.2" },
+    { p: "El certificado de aptitud psicofísica del personal de conducción tiene, como regla general, una validez de…", o: ["1 año", "3 años", "5 años", "10 años"], c: 0, e: "Un año desde su expedición.", r: "Art. 64.1" },
+    { p: "La licencia de maquinista tiene una validez de…", o: ["5 años", "8 años", "10 años", "Indefinida"], c: 2, e: "10 años, siempre que se cumplan los requisitos psicofísicos.", r: "Art. 36" },
+    { p: "¿Quién otorga la homologación a los centros de formación y de reconocimiento médico?", o: ["El ADIF", "La Dirección General de Infraestructuras Ferroviarias", "Las comunidades autónomas", "Las empresas ferroviarias"], c: 1, e: "La otorga la Dirección General de Infraestructuras Ferroviarias.", r: "Arts. 4 y 5" }
+  ]
+},
+{
+  id: "car", bloque: "especifico", corto: "Cartelones",
+  titulo: "Resolución 8/2022 · Cartelones adicionales al RCF",
+  fuente: "Resolución 8/2022 de la AESF (ETC CAR, versión 2.0)",
+  lecciones: [
+    { t: "Qué es la ETC CAR", p: [
+      "Es una <b>Especificación Técnica de Circulación</b> aprobada por la <b>AESF</b> (Agencia Estatal de Seguridad Ferroviaria) con cartelones que <b>no están en el RCF</b>.",
+      "Complementa el artículo <b>2.1.3.13 «Cartelones»</b> del Libro 2 del RCF.",
+      "El RCF se aprobó por el <b>Real Decreto 664/2015</b>, de 17 de julio.",
+      "Es una medida <b>transitoria</b>, hasta la siguiente actualización del RCF y del Catálogo Oficial de Señales."
+    ], k: "Cartelones nuevos que aún no caben en el RCF." },
+    { t: "Versiones y novedades", p: [
+      "La <b>versión 1.0</b> se aprobó en octubre de 2021 (Resolución 4/2021), que queda <b>sin efecto</b>.",
+      "La Resolución 8/2022 aprueba la <b>versión 2.0</b> (noviembre de 2022). Surte efectos al día siguiente de publicarse en la web de la AESF.",
+      "La 2.0 añade cartelones de «<b>Cruce entre andenes</b>», «<b>Cambios de modo ASFA</b>», «<b>Inicio y fin de LZB</b>» y un nuevo aspecto luminoso de «<b>Silbar</b>».",
+      "Las balizas de la señal <b>FI15AO</b> se implantarán con el despliegue del <b>ASFA digital</b>."
+    ], k: "4/2021 → versión 1.0 · 8/2022 → versión 2.0." }
+  ],
+  preguntas: [
+    { p: "¿Qué organismo aprueba la Especificación Técnica de Circulación de cartelones adicionales (ETC CAR)?", o: ["El ADIF", "La Agencia Estatal de Seguridad Ferroviaria", "El Ministerio de Transportes directamente", "Renfe"], c: 1, e: "La aprueba la AESF mediante la Resolución 8/2022.", r: "Resolución 8/2022" },
+    { p: "La ETC CAR complementa el artículo del RCF dedicado a…", o: ["Las señales portátiles", "Los cartelones (2.1.3.13)", "Las señales de cola", "El bloqueo telefónico"], c: 1, e: "Complementa y desarrolla el artículo 2.1.3.13 «Cartelones» del Libro Segundo.", r: "Resolución 8/2022, preámbulo" },
+    { p: "El RCF fue aprobado por el…", o: ["Real Decreto 664/2015", "Real Decreto 2395/2004", "Real Decreto 810/2007", "Real Decreto 929/2020"], c: 0, e: "Real Decreto 664/2015, de 17 de julio.", r: "Resolución 8/2022, preámbulo" },
+    { p: "¿Qué versión de la ETC CAR aprueba la Resolución 8/2022?", o: ["1.0", "1.1", "2.0", "3.0"], c: 2, e: "Aprueba la versión 2.0 y deja sin efecto la Resolución 4/2021 (versión 1.0).", r: "Resolución 8/2022, Primero" },
+    { p: "¿Cuál de estos cartelones es una novedad de la versión 2.0?", o: ["Vía I y Vía II", "Cruce entre andenes", "Postes kilométricos", "Piquete de entrevías"], c: 1, e: "Añade «Cruce entre andenes», «Cambios de modo ASFA», «Inicio y fin de LZB» y un nuevo aspecto de «Silbar».", r: "ETC CAR, historial de versiones" },
+    { p: "La inclusión de cartelones en la ETC CAR tiene carácter…", o: ["Definitivo", "Transitorio, hasta la siguiente actualización del RCF", "Experimental de un año", "Solo para alta velocidad"], c: 1, e: "Es transitoria hasta la siguiente actualización del RCF y del Catálogo Oficial de Señales.", r: "Resolución 8/2022, preámbulo" }
+  ]
+}
+);
+
+</script>
+<script>
+window.TEMAS = window.TEMAS || [];
+window.TEMAS.push(
+{
+  id: "igu", bloque: "comun", corto: "Igualdad",
+  titulo: "LO 3/2007 · Igualdad efectiva de mujeres y hombres",
+  fuente: "Ley Orgánica 3/2007, de 22 de marzo",
+  lecciones: [
+    { t: "Objeto y principio de igualdad", p: [
+      "Objeto: hacer efectivo el derecho de <b>igualdad de trato y de oportunidades</b> entre mujeres y hombres, eliminando la discriminación de la mujer, desarrollando los artículos <b>9.2 y 14</b> de la Constitución.",
+      "Igualdad de trato = <b>ausencia de toda discriminación, directa o indirecta</b>, por razón de sexo, sobre todo por maternidad, obligaciones familiares y estado civil.",
+      "Se aplica en el acceso al empleo, la formación, la promoción, las condiciones de trabajo (también las retributivas y el despido) y la afiliación sindical."
+    ], k: "Constitución: art. 14 (igualdad) y 9.2 (los poderes públicos la hacen real)." },
+    { t: "Tipos de discriminación y acoso", p: [
+      "<b>Directa</b>: tratar a alguien peor que a otro en situación comparable, por su sexo.",
+      "<b>Indirecta</b>: una norma o práctica <b>aparentemente neutra</b> que pone en desventaja a personas de un sexo (salvo justificación objetiva y medios necesarios y adecuados).",
+      "<b>Embarazo o maternidad</b>: todo trato desfavorable por ello es discriminación <b>directa</b>.",
+      "<b>Acoso sexual</b>: comportamiento verbal o físico de <b>naturaleza sexual</b> que atenta contra la dignidad. <b>Acoso por razón de sexo</b>: comportamiento hecho <b>en función del sexo</b> de la persona. Los dos se consideran siempre discriminatorios."
+    ], k: "Indirecta = parece neutra pero perjudica a un sexo." },
+    { t: "Planes de igualdad en las empresas", p: [
+      "Todas las empresas deben adoptar medidas para evitar la discriminación, <b>negociadas</b> con los representantes de los trabajadores.",
+      "Las empresas de <b>50 o más trabajadores</b> deben elaborar y aplicar un <b>plan de igualdad</b>.",
+      "Plan de igualdad: conjunto ordenado de medidas adoptadas <b>después de un diagnóstico</b> de situación, con objetivos, estrategias y sistemas de seguimiento y evaluación."
+    ], k: "50 trabajadores: plan de igualdad obligatorio (igual que el Comité de Seguridad y Salud en PRL)." }
+  ],
+  preguntas: [
+    { p: "La LO 3/2007 desarrolla los artículos de la Constitución…", o: ["1 y 2", "9.2 y 14", "35 y 40", "103 y 106"], c: 1, e: "Desarrolla los artículos 9.2 y 14 de la Constitución.", r: "LO 3/2007, art. 1" },
+    { p: "El principio de igualdad de trato supone la ausencia de toda discriminación por razón de sexo…", o: ["Solo directa", "Solo indirecta", "Directa o indirecta", "Solo en el empleo público"], c: 2, e: "Ausencia de toda discriminación, directa o indirecta.", r: "Art. 3" },
+    { p: "Una disposición aparentemente neutra que pone a personas de un sexo en desventaja particular es…", o: ["Discriminación directa", "Discriminación indirecta", "Acción positiva", "Acoso por razón de sexo"], c: 1, e: "Es la definición de discriminación indirecta.", r: "Art. 6.2" },
+    { p: "Todo trato desfavorable a las mujeres relacionado con el embarazo o la maternidad constituye…", o: ["Discriminación indirecta", "Discriminación directa por razón de sexo", "Una falta leve", "Acoso laboral"], c: 1, e: "Es discriminación directa por razón de sexo.", r: "Art. 8" },
+    { p: "Cualquier comportamiento, verbal o físico, de naturaleza sexual que atente contra la dignidad de una persona es…", o: ["Acoso por razón de sexo", "Acoso sexual", "Discriminación indirecta", "Acoso moral"], c: 1, e: "Acoso sexual; el realizado en función del sexo es acoso por razón de sexo.", r: "Art. 7.1" },
+    { p: "Están obligadas a elaborar y aplicar un plan de igualdad las empresas de…", o: ["25 o más trabajadores", "50 o más trabajadores", "100 o más trabajadores", "250 o más trabajadores"], c: 1, e: "Empresas de cincuenta o más trabajadores.", r: "Art. 45.2" },
+    { p: "Los planes de igualdad se adoptan…", o: ["Antes de cualquier diagnóstico", "Después de realizar un diagnóstico de situación", "Solo si lo pide la Inspección", "Cada 10 años"], c: 1, e: "Son medidas adoptadas después de realizar un diagnóstico de situación.", r: "Art. 46.1" }
+  ]
+},
+{
+  id: "prl", bloque: "comun", corto: "Riesgos laborales",
+  titulo: "Ley 31/1995 · Prevención de Riesgos Laborales",
+  fuente: "Ley 31/1995 (exposición de motivos y caps. I, III y V)",
+  lecciones: [
+    { t: "Definiciones básicas (art. 4)", p: [
+      "<b>Prevención</b>: actividades o medidas en todas las fases de la empresa para <b>evitar o disminuir</b> los riesgos del trabajo.",
+      "<b>Riesgo laboral</b>: posibilidad de que un trabajador sufra un daño derivado del trabajo. Su gravedad se mide juntando <b>probabilidad y severidad</b>.",
+      "<b>Daños derivados del trabajo</b>: enfermedades, patologías o lesiones sufridas con motivo u ocasión del trabajo.",
+      "<b>Riesgo grave e inminente</b>: probable racionalmente en un futuro inmediato y que puede causar un daño grave."
+    ], k: "Gravedad = probabilidad × severidad." },
+    { t: "Riesgo grave e inminente y obligaciones del trabajador", p: [
+      "Ante un riesgo grave e inminente, el empresario debe <b>informar</b> cuanto antes, permitir <b>interrumpir</b> la actividad y abandonar el lugar, y no exigir volver mientras siga el peligro.",
+      "El trabajador debe: usar bien máquinas y equipos, usar los <b>EPI</b>, no anular los dispositivos de seguridad, <b>informar de inmediato</b> de riesgos, cumplir lo que mande la autoridad y cooperar con el empresario.",
+      "Cada trabajador vela por su seguridad y por la de quienes puedan verse afectados por su trabajo."
+    ], k: "Peligro grave e inminente: puedo parar e irme." },
+    { t: "Consulta y participación (cap. V)", p: [
+      "El empresario debe <b>consultar</b> con antelación a los trabajadores las decisiones que afecten a su seguridad (organización, nuevas tecnologías, servicio de prevención, emergencias, formación…).",
+      "<b>Delegados de Prevención</b>: representantes de los trabajadores con funciones en prevención. Escala: 50–100 trabajadores: <b>2</b> · 101–500: <b>3</b> · 501–1.000: <b>4</b> · 1.001–2.000: <b>5</b> · 2.001–3.000: <b>6</b> · 3.001–4.000: <b>7</b> · más de 4.000: <b>8</b>.",
+      "Hasta 30 trabajadores, el Delegado de Prevención es el <b>Delegado de Personal</b>; de 31 a 49 hay uno elegido entre los Delegados de Personal.",
+      "<b>Comité de Seguridad y Salud</b>: órgano <b>paritario y colegiado</b>, obligatorio con <b>50 o más</b> trabajadores. Lo forman los Delegados de Prevención y el empresario o sus representantes en igual número. Se reúne <b>trimestralmente</b>."
+    ], k: "Comité: 50 trabajadores, paritario, cada 3 meses." }
+  ],
+  preguntas: [
+    { p: "Según la Ley 31/1995, para calificar la gravedad de un riesgo se valoran conjuntamente…", o: ["El coste y la duración", "La probabilidad de que se produzca el daño y su severidad", "El número de trabajadores y el horario", "La edad y la experiencia"], c: 1, e: "Se valoran conjuntamente la probabilidad y la severidad del daño.", r: "Ley 31/1995, art. 4.2" },
+    { p: "Las enfermedades, patologías o lesiones sufridas con motivo u ocasión del trabajo son…", o: ["Riesgos laborales", "Daños derivados del trabajo", "Accidentes in itinere", "Riesgos graves e inminentes"], c: 1, e: "Es la definición de daños derivados del trabajo.", r: "Art. 4.3" },
+    { p: "El riesgo laboral grave e inminente es aquel que…", o: ["Ya ha causado un daño", "Resulta probable racionalmente que se materialice en un futuro inmediato y pueda suponer un daño grave", "Afecta a más de 10 trabajadores", "Ha sido detectado por la Inspección"], c: 1, e: "Probable en un futuro inmediato y con posible daño grave.", r: "Art. 4.4" },
+    { p: "Ante un peligro grave, inminente e inevitable, los trabajadores…", o: ["Deben seguir trabajando hasta que llegue el jefe", "Pueden interrumpir su actividad y, si es necesario, abandonar el lugar de trabajo", "Deben avisar a la Inspección antes de parar", "Solo pueden parar si lo autoriza el Comité"], c: 1, e: "El empresario debe permitir que interrumpan y abandonen el lugar.", r: "Art. 21.1.b" },
+    { p: "¿Cuál NO es una obligación del trabajador en prevención?", o: ["Usar correctamente los equipos de protección", "No poner fuera de funcionamiento los dispositivos de seguridad", "Informar de inmediato de situaciones de riesgo", "Elaborar el plan de prevención de la empresa"], c: 3, e: "El plan de prevención es obligación del empresario.", r: "Art. 29" },
+    { p: "En una empresa de 50 a 100 trabajadores, ¿cuántos Delegados de Prevención corresponden?", o: ["1", "2", "3", "4"], c: 1, e: "De 50 a 100 trabajadores: 2 Delegados de Prevención.", r: "Art. 35.2" },
+    { p: "En una empresa de más de 4.000 trabajadores, el número de Delegados de Prevención es…", o: ["6", "7", "8", "10"], c: 2, e: "De 4.001 en adelante: 8 Delegados de Prevención.", r: "Art. 35.2" },
+    { p: "En las empresas de hasta treinta trabajadores, el Delegado de Prevención será…", o: ["El empresario", "El Delegado de Personal", "Un técnico externo", "El más antiguo"], c: 1, e: "Hasta 30 trabajadores, el Delegado de Prevención es el Delegado de Personal.", r: "Art. 35.2" },
+    { p: "El Comité de Seguridad y Salud se constituye en empresas o centros de trabajo con…", o: ["25 o más trabajadores", "50 o más trabajadores", "100 o más trabajadores", "250 o más trabajadores"], c: 1, e: "En todas las empresas o centros con 50 o más trabajadores.", r: "Art. 38.2" },
+    { p: "El Comité de Seguridad y Salud es un órgano…", o: ["Unipersonal", "Paritario y colegiado", "Solo de los trabajadores", "Solo de la empresa"], c: 1, e: "Paritario y colegiado: Delegados de Prevención y empresa en igual número.", r: "Art. 38.1" },
+    { p: "El Comité de Seguridad y Salud se reunirá…", o: ["Mensualmente", "Trimestralmente", "Semestralmente", "Anualmente"], c: 1, e: "Trimestralmente y siempre que lo pida alguna de las representaciones.", r: "Art. 38.3" }
+  ]
+},
+{
+  id: "adif", bloque: "comun", corto: "Estatuto ADIF",
+  titulo: "RD 2395/2004 · Estatuto de ADIF",
+  fuente: "Real Decreto 2395/2004, de 30 de diciembre",
+  lecciones: [
+    { t: "Qué es ADIF", p: [
+      "Es una <b>entidad pública empresarial</b> (organismo público) con <b>personalidad jurídica propia</b>, plena capacidad de obrar y <b>patrimonio propio</b>.",
+      "Según el texto del Estatuto, está adscrita al <b>Ministerio de Fomento</b> (hoy Ministerio de Transportes) a través de la Secretaría General de Infraestructuras.",
+      "Actúa con <b>autonomía de gestión</b>, teniendo en cuenta el interés público, la seguridad de los usuarios y la eficacia del sistema ferroviario.",
+      "Le corresponde mantener y explotar sus infraestructuras y <b>gestionar los sistemas de control, circulación y seguridad</b>, funciones que <b>no puede encomendar a terceros</b> (con una excepción legal)."
+    ], k: "Entidad pública empresarial con autonomía de gestión." },
+    { t: "Órganos de gobierno", p: [
+      "Son dos: el <b>Consejo de Administración</b> y el <b>Presidente</b>.",
+      "Consejo: el Presidente y entre <b>9 y 10 vocales</b>. Los vocales los nombra y cesa el Ministerio.",
+      "Se reúne al menos <b>11 veces al año</b>, a iniciativa del Presidente o de al menos la mitad de los vocales.",
+      "Acuerdos por <b>mayoría absoluta</b> de los presentes o representados; si hay empate, el Presidente tiene <b>voto de calidad</b>.",
+      "Comisiones Delegadas: entre <b>3 y 7</b> vocales.",
+      "El Presidente lo nombra el <b>Consejo de Ministros</b>, a propuesta del Ministro. Representa a la entidad."
+    ], k: "Consejo: Presidente + 9-10 vocales, 11 reuniones al año." }
+  ],
+  preguntas: [
+    { p: "ADIF se configura como…", o: ["Una sociedad anónima", "Una entidad pública empresarial", "Un organismo autónomo", "Una fundación pública"], c: 1, e: "Es una entidad pública empresarial con personalidad jurídica propia.", r: "RD 2395/2004, Estatuto, art. 1" },
+    { p: "En el ejercicio de sus funciones, ADIF actúa con…", o: ["Dependencia total del Ministerio", "Autonomía de gestión", "Autonomía política", "Independencia judicial"], c: 1, e: "Actúa con autonomía de gestión dentro de los límites legales.", r: "Art. 2" },
+    { p: "Los órganos de gobierno de ADIF son…", o: ["El Director General y el Gerente", "El Consejo de Administración y el Presidente", "La Junta General y el Consejo", "El Presidente y el Vicepresidente"], c: 1, e: "Consejo de Administración y Presidente.", r: "Art. 14" },
+    { p: "El Consejo de Administración de ADIF está formado por el Presidente y…", o: ["Entre 5 y 7 vocales", "Entre 9 y 10 vocales", "Entre 12 y 15 vocales", "20 vocales"], c: 1, e: "Un mínimo de nueve y un máximo de diez vocales.", r: "Art. 15.1" },
+    { p: "El Consejo de Administración de ADIF se reunirá al menos…", o: ["Seis veces al año", "Once veces al año", "Una vez al mes", "Cuatro veces al año"], c: 1, e: "Al menos once veces al año.", r: "Art. 19.1" },
+    { p: "Los acuerdos del Consejo de Administración se adoptan por…", o: ["Unanimidad", "Mayoría absoluta de los miembros presentes o representados", "Mayoría de dos tercios", "Mayoría simple de todos los vocales"], c: 1, e: "Mayoría absoluta de presentes o representados; en empate, voto de calidad del Presidente.", r: "Art. 20.1" },
+    { p: "El Presidente de ADIF es nombrado por…", o: ["El Consejo de Administración", "El Consejo de Ministros, a propuesta del Ministro", "El Rey", "Las Cortes Generales"], c: 1, e: "Por el Consejo de Ministros, a propuesta del Ministro.", r: "Art. 23.1" },
+    { p: "Las Comisiones Delegadas del Consejo tendrán un número de vocales…", o: ["De 2 a 4", "De 3 a 7", "De 5 a 9", "Libre"], c: 1, e: "No inferior a tres ni superior a siete.", r: "Art. 18" }
+  ]
+},
+{
+  id: "dr", bloque: "comun", corto: "Declaración Red",
+  titulo: "Declaración sobre la Red Adif 2027 (caps. I y II)",
+  fuente: "Declaración sobre la Red 2027, caps. 1 y 2",
+  lecciones: [
+    { t: "Qué es la Declaración sobre la Red (DR)", p: [
+      "Documento que expone las características de la infraestructura que se pone a disposición de las <b>empresas ferroviarias y candidatos</b>, y las condiciones de acceso.",
+      "Detalla normas, plazos y criterios de los <b>cánones</b> y de la <b>adjudicación de capacidad</b>.",
+      "Se rige por la <b>Orden FOM/897/2005</b>. Su estructura sigue la guía de <b>RailNet Europe (RNE)</b>.",
+      "Es <b>vinculante</b> para empresas, candidatos y el administrador. En seguridad es solo <b>informativa</b>: prevalecen los documentos reglamentarios."
+    ], k: "La DR es el «catálogo con condiciones» de la red." },
+    { t: "Vigencia y grandes cifras", p: [
+      "Horario de servicio 2027: del <b>13 de diciembre de 2026</b> (00:00) al <b>11 de diciembre de 2027</b> (24:00).",
+      "Red titularidad de Adif: unos <b>11.676 km</b>. La mayor parte es convencional de <b>ancho ibérico</b> (unos 10.212 km).",
+      "Tres anchos: <b>ibérico 1.668 mm</b>, <b>estándar 1.435 mm</b> y <b>métrico 1.000 mm</b> (unos 1.195 km).",
+      "Unas <b>1.445</b> estaciones y unos <b>13.619</b> empleados (datos de 2025/2026).",
+      "Vía de <b>ancho mixto</b> (tercer carril): circulan trenes de dos anchos con un único sistema de bloqueo."
+    ], k: "1.668 ibérico · 1.435 estándar · 1.000 métrico." }
+  ],
+  preguntas: [
+    { p: "¿Qué norma regula la Declaración sobre la Red y el procedimiento de adjudicación de capacidad?", o: ["Orden FOM/2872/2010", "Orden FOM/897/2005", "RD 664/2015", "Ley 53/1984"], c: 1, e: "La Orden FOM/897/2005, de 7 de abril.", r: "DR 2027, 1.1" },
+    { p: "El horario de servicio 2027 de la Declaración sobre la Red empieza el…", o: ["1 de enero de 2027", "13 de diciembre de 2026", "12 de diciembre de 2026", "1 de diciembre de 2026"], c: 1, e: "Del 13 de diciembre de 2026 a las 00:00 al 11 de diciembre de 2027 a las 24:00.", r: "DR 2027, 1.5.1" },
+    { p: "La separación entre carriles del ancho ibérico es de…", o: ["1.000 mm", "1.435 mm", "1.668 mm", "1.520 mm"], c: 2, e: "Ibérico 1.668 mm; estándar 1.435 mm; métrico 1.000 mm.", r: "DR 2027, cap. 2" },
+    { p: "En materia de seguridad en la circulación, la información de la Declaración sobre la Red tiene carácter…", o: ["Vinculante y prioritario", "Únicamente informativo", "Sancionador", "Reglamentario"], c: 1, e: "Es informativa; prevalecen los documentos técnicos y reglamentarios de seguridad.", r: "DR 2027, 1.3.2" },
+    { p: "Las vías de ancho mixto (tercer carril) permiten…", o: ["Circular solo en ancho métrico", "La circulación de trenes de dos anchos con un único sistema de bloqueo", "Cambiar de ancho en marcha", "Circular sin señales"], c: 1, e: "Doble ancho (ibérico y estándar) con un único sistema de bloqueo.", r: "DR 2027, cap. 2 y RCF 1.1.1.3" },
+    { p: "La mayor parte de la red titularidad de Adif es…", o: ["Alta velocidad de ancho estándar", "Convencional de ancho ibérico", "Ancho métrico", "Ancho mixto"], c: 1, e: "Unos 10.212 km de los casi 11.676 km son convencionales de ancho ibérico.", r: "DR 2027, 1.2.2" }
+  ]
+},
+{
+  id: "ebep", bloque: "comun", corto: "Deberes EBEP",
+  titulo: "EBEP · Deberes y código de conducta",
+  fuente: "RDL 5/2015, EBEP, Título III, cap. VI (arts. 52 a 54)",
+  lecciones: [
+    { t: "Deberes y código de conducta (art. 52)", p: [
+      "Los empleados públicos deben desempeñar con <b>diligencia</b> sus tareas y velar por los intereses generales, sujetos a la Constitución y al ordenamiento.",
+      "Principios: objetividad, integridad, neutralidad, responsabilidad, imparcialidad, confidencialidad, dedicación al servicio público, transparencia, ejemplaridad, austeridad, accesibilidad, eficacia, honradez, promoción del entorno cultural y medioambiental, y respeto a la igualdad entre mujeres y hombres.",
+      "El código de conducta está formado por <b>principios éticos (art. 53)</b> y <b>principios de conducta (art. 54)</b>, y sirve para interpretar el <b>régimen disciplinario</b>."
+    ], k: "Código de conducta = éticos (53) + conducta (54)." },
+    { t: "Principios éticos y de conducta", p: [
+      "Éticos: respetar la Constitución; buscar el interés general; <b>lealtad y buena fe</b>; no discriminar; <b>abstenerse</b> si hay interés personal; no aceptar tratos de favor; no influir en trámites sin justa causa.",
+      "Conducta: tratar con respeto; cumplir jornada y horario; <b>obedecer</b> las órdenes salvo infracción manifiesta del ordenamiento (y entonces comunicarlo a la inspección); administrar los bienes públicos con austeridad.",
+      "<b>Rechazar regalos</b> o favores que vayan más allá de los usos habituales, sociales y de cortesía.",
+      "Mantener actualizada su formación, cumplir las normas de seguridad y salud, y atender en la lengua oficial que pida el ciudadano."
+    ], k: "Obedecer sí, salvo infracción manifiesta." }
+  ],
+  preguntas: [
+    { p: "El Código de Conducta de los empleados públicos está configurado por…", o: ["Los derechos y deberes", "Los principios éticos y los principios de conducta", "El régimen disciplinario", "Las instrucciones del superior"], c: 1, e: "Por los principios éticos (art. 53) y de conducta (art. 54).", r: "EBEP, art. 52" },
+    { p: "Los principios y reglas del código de conducta informarán la interpretación y aplicación del…", o: ["Régimen retributivo", "Régimen disciplinario", "Régimen de incompatibilidades", "Sistema de acceso"], c: 1, e: "Informarán la interpretación y aplicación del régimen disciplinario.", r: "Art. 52" },
+    { p: "¿Cuál es un principio ÉTICO (art. 53) del empleado público?", o: ["Cumplir la jornada y el horario", "Abstenerse en asuntos en los que tenga un interés personal", "Mantener actualizada su formación", "Observar las normas de seguridad laboral"], c: 1, e: "La abstención por interés personal es un principio ético; los demás son de conducta.", r: "Art. 53.5" },
+    { p: "Los empleados públicos obedecerán las instrucciones y órdenes profesionales de los superiores, salvo que…", o: ["No estén por escrito", "Constituyan una infracción manifiesta del ordenamiento jurídico", "Sean fuera del horario", "No las compartan"], c: 1, e: "Salvo infracción manifiesta; en ese caso lo comunican a los órganos de inspección.", r: "Art. 54.3" },
+    { p: "Respecto a los regalos, el empleado público…", o: ["Puede aceptar cualquiera de menos de 100 €", "Rechazará cualquier regalo, favor o servicio en condiciones ventajosas que vaya más allá de los usos habituales, sociales y de cortesía", "Debe comunicarlos todos al superior", "Puede aceptarlos si no son en dinero"], c: 1, e: "Rechaza los que van más allá de los usos habituales, sociales y de cortesía.", r: "Art. 54.6" },
+    { p: "Actuar con lealtad y buena fe con la Administración, superiores, compañeros, subordinados y ciudadanos es un principio…", o: ["De conducta", "Ético", "Disciplinario", "Retributivo"], c: 1, e: "Es un principio ético (art. 53.3).", r: "Art. 53.3" }
+  ]
+},
+{
+  id: "inc", bloque: "comun", corto: "Incompatibilidades",
+  titulo: "Ley 53/1984 · Incompatibilidades del personal",
+  fuente: "Ley 53/1984, de 26 de diciembre",
+  lecciones: [
+    { t: "La regla general", p: [
+      "El personal del sector público <b>no puede compatibilizar</b> su actividad con un <b>segundo puesto</b> en el sector público, salvo en los casos de la ley.",
+      "Excepciones a un segundo puesto público: funciones <b>docente y sanitaria</b>, y otros casos por interés público. Hace falta <b>autorización previa y expresa</b>.",
+      "Límite de sueldo para autorizarla: lo cobrado por ambos puestos no puede superar el sueldo de <b>Director General</b> ni el del puesto principal incrementado (30 % grupo A, 35 % B, 40 % C, 45 % D, 50 % E)."
+    ], k: "Regla: un solo puesto público." },
+    { t: "Actividades privadas y exentas", p: [
+      "No se pueden ejercer actividades privadas <b>relacionadas directamente</b> con las del organismo donde se trabaja.",
+      "Para actividades privadas hace falta el <b>reconocimiento previo de compatibilidad</b>, que se resuelve en <b>2 meses</b>. No puede cambiar la jornada ni el horario, y se pierde si se cambia de puesto.",
+      "No se reconoce compatibilidad si el complemento específico incluye el <b>factor de incompatibilidad</b>, ni al personal directivo.",
+      "Exentas: administrar el <b>patrimonio personal o familiar</b>, cursos o conferencias no habituales (hasta <b>75 horas al año</b>), formar parte de <b>tribunales</b> de oposiciones, producción literaria, artística o científica, etc."
+    ], k: "Tribunales de oposiciones y patrimonio propio: libres." }
+  ],
+  preguntas: [
+    { p: "Según la Ley 53/1984, el personal incluido en su ámbito no podrá compatibilizar sus actividades con…", o: ["Cualquier actividad privada", "Un segundo puesto de trabajo, cargo o actividad en el sector público, salvo en los supuestos previstos", "Estudios universitarios", "La administración de su patrimonio"], c: 1, e: "La regla general es no tener un segundo puesto en el sector público.", r: "Ley 53/1984, art. 1" },
+    { p: "Para ejercer una segunda actividad en el sector público, en los casos permitidos, es indispensable…", o: ["Avisar al jefe", "La previa y expresa autorización de compatibilidad", "Que sea a tiempo completo", "Tener más de 10 años de antigüedad"], c: 1, e: "Es indispensable la previa y expresa autorización.", r: "Art. 3" },
+    { p: "Para autorizar la compatibilidad, lo percibido por ambos puestos no podrá superar la remuneración del cargo de…", o: ["Ministro", "Secretario de Estado", "Director General", "Subdirector General"], c: 2, e: "No puede superar la remuneración prevista para Director General.", r: "Art. 7.1" },
+    { p: "La resolución sobre el reconocimiento de compatibilidad para actividades privadas se dictará en el plazo de…", o: ["15 días", "1 mes", "2 meses", "3 meses"], c: 2, e: "En el plazo de dos meses.", r: "Art. 14" },
+    { p: "¿Cuál de estas actividades está exceptuada del régimen de incompatibilidades?", o: ["Trabajar en una empresa contratista del organismo", "La participación en tribunales calificadores de pruebas selectivas", "Un segundo puesto en otro ministerio", "Asesorar a empresas del sector"], c: 1, e: "Participar en tribunales de pruebas selectivas está exceptuado.", r: "Art. 19.c" },
+    { p: "Dar cursos o conferencias en centros oficiales de formación está exceptuado si no es permanente ni supone más de…", o: ["50 horas al año", "75 horas al año", "100 horas al año", "150 horas al año"], c: 1, e: "No más de setenta y cinco horas al año.", r: "Art. 19.b" },
+    { p: "Los reconocimientos de compatibilidad para actividades privadas…", o: ["Pueden reducir la jornada", "No podrán modificar la jornada de trabajo y horario del interesado", "Son indefinidos aunque se cambie de puesto", "Los concede el propio trabajador"], c: 1, e: "No modifican jornada ni horario y quedan sin efecto si se cambia de puesto.", r: "Art. 14" }
+  ]
+}
+);
+
+</script>
+<script>
+(function(){
+'use strict';
+
+/* ---------- Datos ---------- */
+const TEMAS = window.TEMAS || [];
+const T = {}; TEMAS.forEach(t => T[t.id] = t);
+const ORDEN = ['rcf1','rcf2','rcf3','fom','car','igu','prl','adif','dr','ebep','inc'].filter(id => T[id]);
+TEMAS.forEach(t => { if (!ORDEN.includes(t.id)) ORDEN.push(t.id); });
+const QS = [];
+TEMAS.forEach(t => t.preguntas.forEach((q, i) => QS.push(Object.assign({}, q, { key: t.id + ':' + i, tema: t.id, bloque: t.bloque }))));
+const EXAM = new Date(2026, 11, 12, 10, 45, 0);
+const LETRAS = 'ABCD';
+
+/* ---------- Guardado ---------- */
+const KEY = 'fc2609';
+let S = {};
+try { S = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { S = {}; }
+S.q = S.q || {}; S.leidas = S.leidas || {}; S.sims = S.sims || []; S.act = S.act || {};
+S.tema = S.tema || 'sistema'; S.nTest = (S.nTest == null) ? 10 : S.nTest;
+function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* sin guardado: sigue en memoria */ } }
+
+/* ---------- Fechas (días locales) ---------- */
+const dayOf = d => Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5);
+const today = () => dayOf(new Date());
+const EXAM_DAY = dayOf(EXAM);
+const DIAS = ['Dom','Lun','Mar','Mié','Jue','Vie','Sáb'];
+function fechaCorta(n) { const d = new Date(n * 864e5); return DIAS[d.getUTCDay()] + ' ' + d.getUTCDate(); }
+function cuando(n) { const t = today(); if (n <= t) return 'hoy'; if (n === t + 1) return 'mañana'; return fechaCorta(n); }
+
+/* ---------- Utilidades ---------- */
+const $ = (s, el) => (el || document).querySelector(s);
+const app = $('#app');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+const fmt = (n, d) => n.toLocaleString('es-ES', { minimumFractionDigits: d == null ? 2 : d, maximumFractionDigits: d == null ? 2 : d });
+const plural = (n, s, p) => n + ' ' + (n === 1 ? s : (p || s + 's'));
+const ARROW = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+const BACK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>';
+const CHEV = '<svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
+let toastT;
+function toast(msg) { const el = $('#toast'); el.textContent = msg; el.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => el.classList.remove('show'), 2400); }
+function vibrar(ms) { try { if (navigator.vibrate && (!navigator.userActivation || navigator.userActivation.hasBeenActive)) navigator.vibrate(ms); } catch (e) {} }
+function countUp(el, to, dec) {
+  if (reduce.matches) { el.textContent = fmt(to, dec); return; }
+  const t0 = performance.now(), dur = 700;
+  const step = now => { const p = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - p, 3); el.textContent = fmt(to * e, dec); if (p < 1) requestAnimationFrame(step); };
+  requestAnimationFrame(step);
+}
+function marcarActividad(tipo) { const d = today(); S.act[d] = S.act[d] || { t: 0, s: 0 }; S.act[d][tipo]++; save(); }
+
+/* ---------- Repaso espaciado ---------- */
+function record(q, ok) {
+  const s = S.q[q.key] || { n: 0, ok: 0, bad: 0, streak: 0, due: 0 };
+  s.n++;
+  if (ok) { s.ok++; s.streak++; s.due = today() + (s.streak >= 2 ? 7 : 3); }
+  else { s.bad++; s.streak = 0; s.due = today() + 1; }
+  s.last = ok ? 1 : 0;
+  S.q[q.key] = s; save();
+}
+function recordBlank(q) {
+  const s = S.q[q.key] || { n: 0, ok: 0, bad: 0, streak: 0, due: 0 };
+  s.n++; s.streak = 0; s.due = today() + 1; s.last = 0;
+  S.q[q.key] = s; save();
+}
+const failedList = () => QS.filter(q => S.q[q.key] && S.q[q.key].bad > 0);
+const dueList = () => failedList().filter(q => S.q[q.key].due <= today());
+function prio(q) {
+  const s = S.q[q.key];
+  if (!s || !s.n) return 2 + Math.random();
+  if (s.due <= today()) return 3 + (s.last ? 0 : 1) + Math.random();
+  return Math.random() * (s.last ? 1 : 2);
+}
+const pickPrio = (pool, n) => shuffle(pool.map(q => [prio(q), q]).sort((a, b) => b[0] - a[0]).slice(0, n).map(x => x[1]));
+
+/* ---------- Dominio por tema ---------- */
+function dominio(id) {
+  const t = T[id]; let sum = 0;
+  t.preguntas.forEach((q, i) => { const s = S.q[id + ':' + i]; if (s && s.n && s.last) sum += s.streak >= 2 ? 1 : 0.6; });
+  return t.preguntas.length ? sum / t.preguntas.length : 0;
+}
+const senal = d => d >= 0.75 ? 'g' : d >= 0.4 ? 'y' : 'r';
+const SENAL_TXT = { r: 'flojo', y: 'a medias', g: 'dominado' };
+const sigHTML = (s, cls) => `<span class="sig ${cls || ''}" data-s="${s}" role="img" aria-label="Señal en ${s === 'r' ? 'rojo' : s === 'y' ? 'amarillo' : 'verde'}: ${SENAL_TXT[s]}"><i></i><i></i><i></i></span>`;
+const leidas = id => (S.leidas[id] || []).length;
+function firstUnread(id) { const r = S.leidas[id] || []; const i = T[id].lecciones.findIndex((_, k) => !r.includes(k)); return i < 0 ? 0 : i; }
+const temaLeido = id => leidas(id) >= T[id].lecciones.length;
+
+/* ---------- Plan por días ---------- */
+const ITEMS = [['rcf1'], ['rcf2'], ['rcf3'], ['fom', 'car'], ['igu', 'prl', 'adif'], ['dr', 'ebep', 'inc']].map(a => a.filter(id => T[id])).filter(a => a.length);
+function plan() {
+  if (S.planStart == null) { S.planStart = Math.min(today(), EXAM_DAY - 1); save(); }
+  const start = S.planStart, N = Math.max(1, EXAM_DAY - start), days = [];
+  if (N === 1) days.push({ tipo: 'sim', temas: [] });
+  else {
+    const study = N - 1;
+    if (study >= ITEMS.length) {
+      ITEMS.forEach(it => days.push({ tipo: 'leer', temas: it }));
+      for (let i = ITEMS.length; i < study; i++) days.push({ tipo: 'repaso', temas: [] });
+    } else {
+      for (let d = 0; d < study; d++) {
+        const a = Math.floor(d * ITEMS.length / study), b = Math.floor((d + 1) * ITEMS.length / study);
+        days.push({ tipo: 'leer', temas: [].concat.apply([], ITEMS.slice(a, b)) });
+      }
+    }
+    days.push({ tipo: 'sim', temas: [] });
+  }
+  return days.map((d, i) => Object.assign(d, { day: start + i }));
+}
+function diaHecho(d) {
+  if (d.tipo === 'leer') return d.temas.every(temaLeido);
+  if (d.tipo === 'repaso') return !!(S.act[d.day] && S.act[d.day].t);
+  return S.sims.some(s => s.d >= d.day);
+}
+function diaTitulo(d) {
+  if (d.tipo === 'leer') return d.temas.map(id => T[id].corto).join(' + ');
+  if (d.tipo === 'repaso') return 'Repaso del específico';
+  return 'Simulacro completo';
+}
+function diaDetalle(d) {
+  if (d.tipo === 'leer') { const n = d.temas.reduce((a, id) => a + T[id].lecciones.length, 0); return plural(n, 'lección', 'lecciones') + ' + repaso de fallos'; }
+  if (d.tipo === 'repaso') return 'Test de 20 del específico + tus fallos';
+  return '20 + 10 preguntas cronometradas y repaso de fallos';
+}
+
+/* ---------- Tema claro / oscuro ---------- */
+const TEMA_ICON = {
+  sistema: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg>',
+  claro: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg>',
+  oscuro: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>'
+};
+const TEMA_SIG = { sistema: 'claro', claro: 'oscuro', oscuro: 'sistema' };
+function aplicarTema() {
+  document.documentElement.setAttribute('data-theme', S.tema);
+  const b = $('#themeBtn'); b.innerHTML = TEMA_ICON[S.tema];
+  b.setAttribute('aria-label', 'Tema: ' + S.tema + '. Pulsa para cambiar');
+  b.title = 'Tema: ' + S.tema;
+  const dark = S.tema === 'oscuro' || (S.tema === 'sistema' && matchMedia('(prefers-color-scheme: dark)').matches);
+  $('meta[name="theme-color"]').setAttribute('content', dark ? '#141a26' : '#f3f5f9');
+}
+$('#themeBtn').addEventListener('click', () => { S.tema = TEMA_SIG[S.tema]; save(); aplicarTema(); toast('Tema: ' + S.tema); });
+
+/* ---------- Teclado ---------- */
+let KEYH = null;
+document.addEventListener('keydown', e => { if (KEYH && !e.ctrlKey && !e.metaKey && !e.altKey) KEYH(e); });
+
+/* ---------- Componente: pregunta con corrección al momento ---------- */
+function askQ(el, q, o) {
+  const perm = shuffle([0, 1, 2, 3]), cpos = perm.indexOf(q.c);
+  el.innerHTML = `<div class="q enter">
+    <div class="q-meta"><span>${o.label || ''}</span><span>${T[q.tema].corto}</span></div>
+    <h2 class="q-p">${q.p}</h2>
+    <div class="opts">${perm.map((pi, i) => `<button class="opt" type="button" data-i="${i}"><span class="let">${LETRAS[i]}</span><span>${q.o[pi]}</span></button>`).join('')}</div>
+    ${o.blank ? '<button class="btn ghost blank" type="button">Dejar en blanco</button>' : ''}
+    <div class="fb" aria-live="polite"></div></div>`;
+  const btns = [...el.querySelectorAll('.opt')], fb = $('.fb', el);
+  let done = false;
+  function finish(i) {
+    if (done) return; done = true;
+    const blank = i === null, ok = i === cpos;
+    btns.forEach((b, j) => { b.disabled = true; if (j === cpos) b.classList.add('ok'); else if (j === i) b.classList.add('bad'); else b.classList.add('dim'); });
+    const bl = $('.blank', el); if (bl) bl.remove();
+    if (blank) recordBlank(q); else record(q, ok);
+    if (!blank && !ok) vibrar(30);
+    const head = blank ? 'En blanco: ni suma ni resta.' : ok ? 'Correcto' : 'No es esa. La buena es la ' + LETRAS[cpos] + '.';
+    fb.innerHTML = `<div class="fb-box ${ok ? 'is-ok' : 'is-bad'}"><strong>${head}</strong>
+      ${!ok ? `<p><b>${LETRAS[cpos]}.</b> ${q.o[q.c]}</p>` : ''}
+      <p>${q.e}</p><p class="ref"><span>Dónde viene</span>${q.r}</p></div>
+      <button class="btn primary nextq" type="button">${o.nextTxt || 'Siguiente'} ${ARROW}</button>`;
+    const nb = $('.nextq', fb);
+    nb.addEventListener('click', () => o.onNext && o.onNext());
+    if (o.onResult) o.onResult(blank ? null : ok);
+    nb.focus({ preventScroll: true });
+    setTimeout(() => { const r = fb.getBoundingClientRect(); if (r.bottom > innerHeight) fb.scrollIntoView({ behavior: reduce.matches ? 'auto' : 'smooth', block: 'end' }); }, 60);
+  }
+  btns.forEach((b, i) => b.addEventListener('click', () => finish(i)));
+  const bl = $('.blank', el); if (bl) bl.addEventListener('click', () => finish(null));
+  KEYH = e => { if (done) return; const k = e.key.toLowerCase(); const i = '1234'.indexOf(k) >= 0 ? '1234'.indexOf(k) : 'abcd'.indexOf(k); if (i >= 0 && k.length === 1) { e.preventDefault(); finish(i); } };
+}
+
+/* ---------- Bloques reutilizables ---------- */
+function temasHTML(bloque, base) {
+  return '<div class="list">' + ORDEN.filter(id => !bloque || T[id].bloque === bloque).map(id => {
+    const t = T[id], d = dominio(id), s = senal(d), L = t.lecciones.length, l = leidas(id);
+    const href = base === 'test' ? `#/test/t/${id}` : `#/leer/${id}/${firstUnread(id)}`;
+    const sub = base === 'test' ? `<span>${plural(t.preguntas.length, 'pregunta')}</span><span>Dominio ${Math.round(d * 100)} %</span>` : `<span>${l}/${L} lecciones</span><span>Dominio ${Math.round(d * 100)} %</span>`;
+    return `<a class="tema" href="${href}">${sigHTML(s)}<div class="info"><h4>${t.corto}</h4><div class="sub">${sub}</div><div class="bar"><i data-w="${Math.round((base === 'test' ? d : l / L) * 100)}"></i></div></div>${CHEV}</a>`;
+  }).join('') + '</div>';
+}
+function animarBarras() { requestAnimationFrame(() => requestAnimationFrame(() => document.querySelectorAll('.bar>i[data-w]').forEach(i => i.style.width = i.dataset.w + '%'))); }
+function siguienteTema(desde) {
+  const P = plan(), hoy = P.find(d => d.day === today());
+  const cand = (hoy && hoy.temas.filter(id => id !== desde && !temaLeido(id))) || [];
+  if (cand.length) return cand[0];
+  return ORDEN.find(id => id !== desde && !temaLeido(id)) || null;
+}
+
+/* ---------- Inicio ---------- */
+let cdTimer;
+function tickCountdown() {
+  const el = $('#cd'); if (!el) return;
+  let ms = EXAM - Date.now();
+  if (ms <= 0) { el.innerHTML = '<b>¡Hoy!</b>'; return; }
+  const d = Math.floor(ms / 864e5); ms -= d * 864e5;
+  const h = Math.floor(ms / 36e5); ms -= h * 36e5;
+  const m = Math.floor(ms / 6e4);
+  const p = n => String(n).padStart(2, '0');
+  el.innerHTML = `<b>${p(d)}</b><small>${d === 1 ? 'día' : 'días'}</small><b>${p(h)}</b><small>h</small><b>${p(m)}</b><small>min</small>`;
+  el.setAttribute('aria-label', `Faltan ${d} días, ${h} horas y ${m} minutos`);
+}
+function continuar() {
+  if (S.last && T[S.last.id]) {
+    const t = T[S.last.id], n = Math.min(S.last.n, t.lecciones.length - 1);
+    return { href: `#/leer/${t.id}/${n}`, title: 'Seguir donde lo dejé', sub: `${t.corto} · lección ${n + 1} de ${t.lecciones.length}` };
+  }
+  const id = siguienteTema(null) || ORDEN[0];
+  return { href: `#/leer/${id}/${firstUnread(id)}`, title: 'Empezar a estudiar', sub: `${T[id].corto} · lección ${firstUnread(id) + 1}` };
+}
+function hoyHTML(P) {
+  const td = today(), due = dueList().length;
+  if (td >= EXAM_DAY) return `<section class="today"><h2>${td === EXAM_DAY ? 'Hoy es el examen' : 'El examen ya pasó'}</h2><p>${td === EXAM_DAY ? 'Repasa solo los trucos y llega con tiempo. A las 10:45, con calma: si descartas una opción, contesta.' : 'Puedes seguir usando la web para repasar.'}</p></section>`;
+  const d = P.find(x => x.day === td) || P[0];
+  let btns = '';
+  if (d.tipo === 'leer') btns = d.temas.map(id => `<a class="btn ${temaLeido(id) ? 'ghost' : 'primary'}" href="#/leer/${id}/${firstUnread(id)}">${T[id].corto}${temaLeido(id) ? ' ✓' : ''}</a>`).join('');
+  else if (d.tipo === 'repaso') btns = `<a class="btn primary" href="#/test/m/especifico">Test de 20 del específico</a>`;
+  else btns = `<a class="btn primary" href="#/sim">Hacer el simulacro</a>`;
+  if (due) btns += `<a class="btn ghost" href="#/test/f/hoy">Repasar ${plural(due, 'fallo')}</a>`;
+  return `<section class="today"><p class="eyebrow">Hoy toca · ${fechaCorta(d.day)}</p><h2>${diaTitulo(d)}</h2><p>${diaDetalle(d)}</p><div class="row">${btns}</div></section>`;
+}
+function planHTML(P) {
+  const td = today();
+  return '<ol class="plan">' + P.map(d => {
+    const done = diaHecho(d);
+    return `<li class="${done ? 'done' : ''} ${d.day === td ? 'hoy' : ''}"><span class="dia">${d.day === td ? 'Hoy' : fechaCorta(d.day)}</span><span class="st"></span><span class="que"><b>${diaTitulo(d)}</b><span>${done ? 'Hecho' : diaDetalle(d)}</span></span></li>`;
+  }).join('') + `<li class="examen"><span class="dia">${fechaCorta(EXAM_DAY)}</span><span class="st"></span><span class="que"><b>Examen · 10:45</b><span>Test general (10) y específico (20 en 20 min)</span></span></li></ol>`;
+}
+function viewHome() {
+  const P = plan(), c = continuar();
+  app.innerHTML = `<div class="home">
+    <div>
+      <section class="board" aria-label="Cuenta atrás hasta el examen">
+        <div class="board-top"><span class="lbl">Examen</span><span>Sábado 12 dic · 10:45</span></div>
+        <div class="count" id="cd"></div>
+        <div class="board-sub">Factor de Circulación de Entrada · 10 preguntas de común + 20 del específico · cada error resta 1/3</div>
+      </section>
+      <a class="btn primary continue" href="${c.href}"><span>${c.title}<small>${c.sub}</small></span>${ARROW}</a>
+      ${hoyHTML(P)}
+      <h2 class="h">Plan hasta el examen</h2>
+      ${planHTML(P)}
+    </div>
+    <div>
+      <h2 class="h">Tu dominio por tema</h2>
+      <p class="hint">Rojo: flojo · amarillo: a medias · verde: dominado. Sale de tus respuestas: una acertada cuenta poco; acertada dos veces seguidas, del todo.</p>
+      <h3 class="h3">Específico <small>RCF, Orden FOM y cartelones · 20 preguntas en el examen</small></h3>
+      ${temasHTML('especifico')}
+      <h3 class="h3">Común <small>10 preguntas en el examen</small></h3>
+      ${temasHTML('comun')}
+      <section class="ajustes">
+        <h2 class="h">Ajustes</h2>
+        <div class="row"><span>Tema de color</span><div class="seg" role="radiogroup" aria-label="Tema de color">${['sistema', 'claro', 'oscuro'].map(v => `<button type="button" role="radio" aria-checked="${S.tema === v}" data-tema="${v}">${v[0].toUpperCase() + v.slice(1)}</button>`).join('')}</div></div>
+        <div class="row"><span>Progreso guardado en este navegador</span><button class="btn danger" type="button" id="reset">Borrar progreso</button></div>
+      </section>
+    </div></div>`;
+  tickCountdown(); clearInterval(cdTimer); cdTimer = setInterval(tickCountdown, 15000);
+  animarBarras();
+  app.querySelectorAll('[data-tema]').forEach(b => b.addEventListener('click', () => {
+    S.tema = b.dataset.tema; save(); aplicarTema();
+    app.querySelectorAll('[data-tema]').forEach(x => x.setAttribute('aria-checked', x === b));
+  }));
+  $('#reset').addEventListener('click', () => {
+    if (!confirm('¿Borrar todo tu progreso (lecciones, respuestas y simulacros)? No se puede deshacer.')) return;
+    const tema = S.tema; S = { q: {}, leidas: {}, sims: [], act: {}, tema: tema, nTest: 10 }; save(); viewHome(); toast('Progreso borrado');
+  });
+}
+
+/* ---------- Explícame ---------- */
+function viewExplica() {
+  app.innerHTML = `<section class="page"><h1 class="title">Explícame</h1>
+    <p class="lead">Cada tema en lecciones cortas: una idea por pantalla y el truco para recordarla. Después de cada lección, una o dos preguntas para fijarla.</p>
+    <h3 class="h3">Específico <small>empieza por aquí: vale el doble</small></h3>${temasHTML('especifico')}
+    <h3 class="h3">Común</h3>${temasHTML('comun')}</section>`;
+  animarBarras();
+}
+const STOP = new Set('para como esta este estos estas desde entre sobre tiene tienen puede pueden cuando donde debe deben segun otra otro otras otros todo todos toda todas cual cuales sino tambien solo siempre hasta hace hacer cada mismo misma mientras menos porque aunque pero sera seran estan sido dicho dicha articulo cuantos cuantas quien mediante dentro tras antes despues trenes tren'.split(' '));
+function toks(s) {
+  const out = new Set();
+  String(s).replace(/<[^>]+>/g, ' ').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').split(/[^a-z0-9]+/).forEach(w => { if ((w.length >= 4 && !STOP.has(w)) || /^\d+$/.test(w)) out.add(w); });
+  return out;
+}
+function lessonQs(t, n, k, usadas) {
+  const L = t.lecciones[n], lt = toks(L.t + ' ' + L.p.join(' ') + ' ' + L.k);
+  const cands = t.preguntas.map((q, i) => {
+    const qq = QS.find(x => x.key === t.id + ':' + i);
+    let sc = 0; toks(q.p + ' ' + q.o[q.c] + ' ' + q.e).forEach(w => { if (lt.has(w)) sc += /^\d+$/.test(w) ? 2 : 1; });
+    const s = S.q[qq.key]; if (s && s.last && s.streak >= 2) sc -= 2;
+    if (usadas.has(qq.key)) sc -= 100;
+    return [sc + Math.random() * 0.8, qq];
+  }).sort((a, b) => b[0] - a[0]);
+  return cands.slice(0, k).map(x => x[1]);
+}
+const USADAS = new Set();
+function viewLeer(id, n) {
+  const t = T[id]; if (!t) return viewExplica();
+  const len = t.lecciones.length;
+  n = Math.max(0, Math.min(isNaN(n) ? 0 : n, len - 1));
+  S.last = { id, n }; save();
+  const L = t.lecciones[n], k = L.p.length <= 2 ? 1 : 2;
+  app.innerHTML = `<section class="page narrow">
+    <div class="runbar"><a class="back" href="#/explica">${BACK}Temas</a><span>${t.corto}</span><span class="num">${n + 1}/${len}</span></div>
+    <div class="track" aria-hidden="true">${t.lecciones.map((_, i) => `<i class="${i < n ? 'done' : i === n ? 'now' : ''}"></i>`).join('')}</div>
+    <div id="stage">
+      <article class="lesson enter" id="lc">
+        <p class="eyebrow">Lección ${n + 1} de ${len}</p>
+        <h1>${L.t}</h1>
+        ${L.p.map(x => `<p>${x}</p>`).join('')}
+        <aside class="truco"><span>Truco para recordarlo</span><p>${L.k}</p></aside>
+      </article>
+      <div class="row end"><button class="btn ghost" type="button" data-act="prev" ${n ? '' : 'disabled'}>${BACK.replace('<svg', '<svg style="transform:none"')}Anterior</button><button class="btn primary" type="button" data-act="quiz">Comprobar con ${plural(k, 'pregunta')} ${ARROW}</button></div>
+    </div></section>`;
+  const prev = () => { if (n) location.hash = `#/leer/${id}/${n - 1}`; };
+  const quiz = () => {
+    const r = S.leidas[id] = S.leidas[id] || []; if (!r.includes(n)) { r.push(n); save(); }
+    const qs = lessonQs(t, n, k, USADAS); qs.forEach(q => USADAS.add(q.key));
+    const stage = $('#stage'); let j = 0;
+    const fin = () => {
+      if (n < len - 1) { S.last = { id, n: n + 1 }; save(); location.hash = `#/leer/${id}/${n + 1}`; }
+      else { const sig = siguienteTema(id); S.last = sig ? { id: sig, n: firstUnread(sig) } : null; save(); location.hash = `#/fin/${id}`; }
+    };
+    const paso = () => {
+      if (j >= qs.length) return fin();
+      const last = j === qs.length - 1;
+      askQ(stage, qs[j], { label: `Pregunta rápida ${j + 1} de ${qs.length}`, nextTxt: !last ? 'Siguiente pregunta' : n < len - 1 ? 'Siguiente lección' : 'Terminar el tema', onNext: () => { j++; paso(); } });
+      scrollTo(0, 0);
+    };
+    paso();
+  };
+  $('[data-act="prev"]').addEventListener('click', prev);
+  $('[data-act="quiz"]').addEventListener('click', quiz);
+  KEYH = e => { if (e.key === 'ArrowLeft') prev(); else if (e.key === 'ArrowRight') quiz(); };
+  let x0 = null, y0 = 0;
+  const lc = $('#lc');
+  lc.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+  lc.addEventListener('touchend', e => {
+    if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0; x0 = null;
+    if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 1.5) { dx < 0 ? quiz() : prev(); }
+  }, { passive: true });
+}
+function viewFin(id) {
+  const t = T[id]; if (!t) return viewExplica();
+  const d = dominio(id), s = senal(d), sig = siguienteTema(id);
+  const txt = { r: 'Señal en rojo: aún flojo. Haz el test del tema; las que falles volverán mañana.', y: 'Señal en amarillo: vas a medias. Un test más y repasa tus fallos.', g: 'Señal en verde: dominado. Repásalo en unos días para que no se apague.' }[s];
+  app.innerHTML = `<section class="page narrow" style="text-align:center">
+    <div class="sig-wrap">${sigHTML(s, 'lg on')}</div>
+    <p class="eyebrow">Tema terminado</p><h1 class="title">${t.corto}</h1>
+    <p class="lead" style="margin:0 auto 18px">${txt} Dominio actual: <b>${Math.round(d * 100)} %</b>.</p>
+    <div class="row" style="justify-content:center">
+      <a class="btn primary" href="#/test/t/${id}">Test de este tema ${ARROW}</a>
+      ${sig ? `<a class="btn ghost" href="#/leer/${sig}/${firstUnread(sig)}">Siguiente: ${T[sig].corto}</a>` : ''}
+      <a class="btn ghost" href="#/inicio">Inicio</a>
+    </div></section>`;
+}
+
+/* ---------- Test ---------- */
+let TST = null;
+function viewTestSetup() {
+  const cnt = b => QS.filter(q => !b || q.bloque === b).length;
+  app.innerHTML = `<section class="page"><h1 class="title">Test</h1>
+    <p class="lead">Opciones barajadas, corrección al momento con la explicación y nota con la fórmula del examen: aciertos − errores ÷ 3. Salen antes las que tienes pendientes de repaso.</p>
+    <div class="seg" role="radiogroup" aria-label="Número de preguntas">${[10, 20, 0].map(v => `<button type="button" role="radio" aria-checked="${S.nTest === v}" data-n="${v}">${v ? v + ' preguntas' : 'Todas'}</button>`).join('')}</div>
+    <h2 class="h">Mezclado</h2>
+    <div class="mix">
+      <a class="btn primary" href="#/test/m/especifico">Específico<small>${cnt('especifico')} preguntas de RCF, FOM y cartelones</small></a>
+      <a class="btn" href="#/test/m/comun">Común<small>${cnt('comun')} preguntas</small></a>
+      <a class="btn" href="#/test/m/todo">Todo el temario<small>${cnt()} preguntas</small></a>
+    </div>
+    <h2 class="h">Por tema</h2>
+    <h3 class="h3">Específico</h3>${temasHTML('especifico', 'test')}
+    <h3 class="h3">Común</h3>${temasHTML('comun', 'test')}</section>`;
+  animarBarras();
+  app.querySelectorAll('[data-n]').forEach(b => b.addEventListener('click', () => {
+    S.nTest = +b.dataset.n; save();
+    app.querySelectorAll('[data-n]').forEach(x => x.setAttribute('aria-checked', x === b));
+  }));
+}
+function startTest(kind, arg) {
+  let pool, title, back = '#/test';
+  if (kind === 't' && T[arg]) { pool = QS.filter(q => q.tema === arg); title = T[arg].corto; }
+  else if (kind === 'm') { pool = arg === 'todo' ? QS : QS.filter(q => q.bloque === arg); title = arg === 'todo' ? 'Todo el temario' : arg === 'comun' ? 'Común mezclado' : 'Específico mezclado'; }
+  else if (kind === 'f') { pool = arg === 'hoy' ? dueList() : failedList(); title = arg === 'hoy' ? 'Repaso de hoy' : 'Todas mis falladas'; back = '#/fallos'; }
+  else return viewTestSetup();
+  const qs = kind === 'f' ? shuffle(pool) : pickPrio(pool, S.nTest || pool.length);
+  if (!qs.length) {
+    app.innerHTML = `<section class="page narrow"><div class="empty"><h2>No hay preguntas aquí</h2><p>${kind === 'f' ? 'No tienes fallos pendientes para hoy. Buen trabajo.' : 'Este grupo está vacío.'}</p><a class="btn primary" href="#/test">Ir a los tests</a></div></section>`;
+    return;
+  }
+  TST = { qs, i: 0, A: 0, E: 0, B: 0, res: [], title, kind, arg, back };
+  app.innerHTML = `<section class="page narrow">
+    <div class="runbar"><a class="back" href="${back}">${BACK}Salir</a><span>${title}</span><span class="num" id="tn"></span></div>
+    <div class="prog"><i id="tp" style="transform:scaleX(0)"></i></div><div id="qbox"></div></section>`;
+  testQ();
+}
+function testQ() {
+  const n = TST.qs.length, q = TST.qs[TST.i];
+  $('#tn').textContent = (TST.i + 1) + '/' + n;
+  $('#tp').style.transform = `scaleX(${TST.i / n})`;
+  askQ($('#qbox'), q, {
+    blank: true, label: 'Pregunta ' + (TST.i + 1),
+    nextTxt: TST.i < n - 1 ? 'Siguiente' : 'Ver mi nota',
+    onResult: ok => { if (ok === null) TST.B++; else if (ok) TST.A++; else TST.E++; TST.res.push([q, ok]); $('#tp').style.transform = `scaleX(${(TST.i + 1) / n})`; },
+    onNext: () => { TST.i++; if (TST.i < n) { testQ(); scrollTo(0, 0); } else testResult(); }
+  });
+}
+function revHTML(items) {
+  return items.map(([q, ok, mine]) => `<details class="rev ${ok === true ? 'ok' : ok === null ? 'blank-r' : ''}"><summary>${q.p}</summary><div class="body">
+    ${mine != null ? `<p>Tu respuesta: ${mine}</p>` : ''}<p><b>Correcta:</b> ${q.o[q.c]}</p><p>${q.e}</p><p class="ref"><span>Dónde viene</span>${q.r}</p></div></details>`).join('');
+}
+function testResult() {
+  marcarActividad('t');
+  const { A, E, B, qs } = TST, n = qs.length, nota = A - E / 3, s10 = nota / n * 10;
+  const fallos = TST.res.filter(r => r[1] !== true);
+  app.innerHTML = `<section class="page narrow">
+    <div class="runbar"><a class="back" href="${TST.back}">${BACK}Volver</a><span>${TST.title}</span><span></span></div>
+    <p class="eyebrow" style="margin-top:12px">Tu nota sobre 10</p>
+    <div class="score"><span class="big" id="sc">0</span><small>/ 10</small></div>
+    <p class="formula">${A} aciertos − ${E} errores ÷ 3 = <b>${fmt(nota)}</b> puntos de ${n}${B ? ` · ${plural(B, 'en blanco', 'en blanco')} (no cuentan)` : ''}</p>
+    ${nota < 0.4 * n ? `<div class="alert"><b>Por debajo del 40 %.</b> En el examen ese es el mínimo de cada test. Repasa las que has fallado: volverán a salir mañana.</div>` : `<div class="alert good"><b>Por encima del 40 %</b>, el mínimo de cada test. ${s10 >= 7 ? 'Muy bien.' : 'Sigue apretando para tener margen.'}</div>`}
+    <div class="row"><button class="btn primary" type="button" id="again">Otro test igual ${ARROW}</button><a class="btn ghost" href="#/test">Elegir otro</a></div>
+    ${fallos.length ? `<h2 class="h">Para repasar (${fallos.length})</h2>${revHTML(fallos)}` : ''}
+  </section>`;
+  countUp($('#sc'), s10, 1);
+  $('#again').addEventListener('click', () => startTest(TST.kind, TST.arg));
+  updateBadge();
+}
+
+/* ---------- Simulacro ---------- */
+const SIMCFG = [{ name: 'específico', bloque: 'especifico', n: 20, sec: 1200 }, { name: 'general', bloque: 'comun', n: 10, sec: 600 }];
+let SIM = null, simTimer = null;
+const CONSEJO = '<p class="tip"><b>Consejo:</b> cada error resta 1/3. Contestar a ciegas entre 4 te deja, de media, igual (0). Pero si descartas con seguridad una opción, compensa contestar: entre 3, la media sale a tu favor (+0,11 por pregunta). Si no descartas ninguna, déjala en blanco.</p>';
+function viewSim() {
+  if (SIM) return SIM.wait ? simWait() : renderSim();
+  const hist = S.sims.slice(-12);
+  app.innerHTML = `<section class="page narrow"><h1 class="title">Simulacro</h1>
+    <p class="lead">Como el día del examen: primero el test específico y después el general. Sin corrección hasta el final.</p>
+    <ul class="facts">
+      <li><b>20</b><span>preguntas del específico (RCF, Orden FOM y cartelones) en <b>20 minutos</b></span></li>
+      <li><b>10</b><span>preguntas del temario común en 10 minutos</span></li>
+      <li><b>−⅓</b><span>por cada error; en blanco no cuenta</span></li>
+      <li><b>40 %</b><span>mínimo en cada test (8 de 20 y 4 de 10) y 50 % entre los dos</span></li>
+    </ul>
+    ${CONSEJO}
+    <div class="row"><button class="btn primary wide" type="button" id="go">Empezar simulacro ${ARROW}</button></div>
+    ${hist.length ? `<h2 class="h">Tus últimos simulacros</h2><div class="history" aria-label="Notas de tus últimos simulacros">${hist.map(s => { const p = Math.max(0, (s.e + s.g) / 30); return `<i class="${s.e >= 8 && s.g >= 4 && s.e + s.g >= 15 ? 'pass' : ''}" style="height:${Math.max(4, p * 100)}%" title="${fmt(s.e + s.g)} de 30"></i>`; }).join('')}</div><p class="hint" style="margin-top:8px">Barra oscura: aprobado con los mínimos. Último: ${fmt(hist[hist.length - 1].e)} de 20 y ${fmt(hist[hist.length - 1].g)} de 10.</p>` : ''}
+    <p class="hint" style="margin-top:20px">El tiempo del test general no viene en tus datos; aquí uso 10 minutos.</p>
+  </section>`;
+  $('#go').addEventListener('click', startSim);
+}
+function startSim() {
+  SIM = {
+    phase: 0, cur: 0, wait: false,
+    sets: SIMCFG.map(c => Object.assign({}, c, { items: shuffle(QS.filter(q => q.bloque === c.bloque)).slice(0, c.n).map(q => ({ q, perm: shuffle([0, 1, 2, 3]), sel: null })) }))
+  };
+  SIM.sets.forEach(s => s.n = s.items.length);
+  SIM.end = Date.now() + SIM.sets[0].sec * 1000;
+  document.body.classList.add('focus');
+  clearInterval(simTimer); simTimer = setInterval(tickSim, 500);
+  renderSim();
+}
+function stopSim() { clearInterval(simTimer); SIM = null; document.body.classList.remove('focus'); }
+function tickSim() {
+  if (!SIM || SIM.wait) return;
+  const left = Math.max(0, Math.round((SIM.end - Date.now()) / 1000)), el = $('#tm');
+  if (el) {
+    el.textContent = String(Math.floor(left / 60)).padStart(2, '0') + ':' + String(left % 60).padStart(2, '0');
+    el.classList.toggle('warn', left <= 300 && left > 60); el.classList.toggle('crit', left <= 60);
+  }
+  if (left <= 0) { toast('Se acabó el tiempo'); entregar(true); }
+}
+function renderSim() {
+  const set = SIM.sets[SIM.phase], it = set.items[SIM.cur], q = it.q, last = SIM.cur === set.n - 1;
+  app.innerHTML = `<section class="page narrow">
+    <div class="runbar"><button class="back" type="button" id="salir">${BACK}Salir</button><span>Test ${set.name} · <span class="num">${SIM.cur + 1}/${set.n}</span></span><span class="timer" id="tm" role="timer" aria-label="Tiempo restante">--:--</span></div>
+    <div class="q enter" style="margin-top:14px">
+      <h2 class="q-p">${q.p}</h2>
+      <div class="opts">${it.perm.map((pi, i) => `<button class="opt ${it.sel === i ? 'sel' : ''}" type="button" data-i="${i}" aria-pressed="${it.sel === i}"><span class="let">${LETRAS[i]}</span><span>${q.o[pi]}</span></button>`).join('')}</div>
+    </div>
+    <div class="row end"><button class="btn ghost" type="button" id="prev" ${SIM.cur ? '' : 'disabled'}>Anterior</button><button class="btn ghost" type="button" id="blank">Dejar en blanco</button><button class="btn ${last ? 'ghost' : 'primary'}" type="button" id="next" ${last ? 'disabled' : ''}>Siguiente</button></div>
+    <div class="qgrid" aria-label="Ir a una pregunta">${set.items.map((x, i) => `<button type="button" class="${x.sel != null ? 'has' : ''} ${i === SIM.cur ? 'now' : ''}" data-go="${i}" aria-label="Pregunta ${i + 1}${x.sel != null ? ', contestada' : ''}">${i + 1}</button>`).join('')}</div>
+    <button class="btn ${last ? 'primary' : 'ghost'} wide" type="button" id="entregar">Entregar test ${set.name}</button>
+    ${CONSEJO}
+  </section>`;
+  tickSim();
+  const go = i => { SIM.cur = Math.max(0, Math.min(set.n - 1, i)); renderSim(); };
+  const pick = i => {
+    it.sel = it.sel === i ? null : i;
+    app.querySelectorAll('.opt').forEach((b, j) => { b.classList.toggle('sel', it.sel === j); b.setAttribute('aria-pressed', it.sel === j); });
+    const g = app.querySelector(`[data-go="${SIM.cur}"]`); g.classList.toggle('has', it.sel != null);
+  };
+  app.querySelectorAll('.opt').forEach((b, i) => b.addEventListener('click', () => pick(i)));
+  $('#prev').addEventListener('click', () => go(SIM.cur - 1));
+  $('#next').addEventListener('click', () => go(SIM.cur + 1));
+  $('#blank').addEventListener('click', () => { it.sel = null; if (!last) go(SIM.cur + 1); else renderSim(); });
+  app.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => go(+b.dataset.go)));
+  $('#entregar').addEventListener('click', () => entregar(false));
+  $('#salir').addEventListener('click', () => { if (confirm('¿Salir del simulacro? Se pierde lo que llevas.')) { stopSim(); location.hash = '#/sim'; viewSim(); } });
+  KEYH = e => {
+    const k = e.key.toLowerCase(), i = '1234'.indexOf(k) >= 0 ? '1234'.indexOf(k) : 'abcd'.indexOf(k);
+    if (k.length === 1 && i >= 0) { e.preventDefault(); pick(i); }
+    else if (e.key === 'ArrowRight') go(SIM.cur + 1); else if (e.key === 'ArrowLeft') go(SIM.cur - 1);
+  };
+}
+function entregar(auto) {
+  const set = SIM.sets[SIM.phase], blancos = set.items.filter(x => x.sel == null).length;
+  if (!auto && blancos && !confirm(`Te ${blancos === 1 ? 'queda 1 pregunta' : 'quedan ' + blancos + ' preguntas'} en blanco. ¿Entregar el test ${set.name}?`)) return;
+  if (SIM.phase === 0) { SIM.phase = 1; SIM.cur = 0; SIM.wait = true; simWait(); }
+  else simResult();
+}
+function simWait() {
+  KEYH = null;
+  app.innerHTML = `<section class="page narrow" style="text-align:center;padding-top:30px">
+    <p class="eyebrow">Test específico entregado</p><h1 class="title">Ahora, el general</h1>
+    <p class="lead" style="margin:0 auto 20px">10 preguntas del temario común en 10 minutos. El tiempo empieza cuando pulses.</p>
+    <button class="btn primary" type="button" id="go2">Empezar el test general ${ARROW}</button></section>`;
+  $('#go2').addEventListener('click', () => { SIM.wait = false; SIM.end = Date.now() + SIM.sets[1].sec * 1000; renderSim(); });
+}
+function simResult() {
+  const r = SIM.sets.map(set => {
+    let A = 0, E = 0, B = 0; const rev = [];
+    set.items.forEach(x => {
+      const q = x.q;
+      if (x.sel == null) { B++; recordBlank(q); rev.push([q, null, 'en blanco']); }
+      else { const ok = x.perm[x.sel] === q.c; ok ? A++ : E++; record(q, ok); rev.push([q, ok, q.o[x.perm[x.sel]]]); }
+    });
+    const net = A - E / 3;
+    return { name: set.name, n: set.n, A, E, B, net, pct: net / set.n, ok40: net >= 0.4 * set.n, rev };
+  });
+  const tot = r[0].net + r[1].net, totN = r[0].n + r[1].n, ok50 = tot >= 0.5 * totN;
+  S.sims.push({ d: today(), e: Math.round(r[0].net * 100) / 100, g: Math.round(r[1].net * 100) / 100 }); S.sims = S.sims.slice(-30);
+  marcarActividad('s');
+  stopSim();
+  const fallos = r.filter(x => !x.ok40);
+  app.innerHTML = `<section class="page narrow">
+    <div class="runbar"><a class="back" href="#/inicio">${BACK}Inicio</a><span>Resultado del simulacro</span><span></span></div>
+    <div class="res2">${r.map(x => `<div class="rbox"><h3>Test ${x.name}</h3>
+      <div class="n">${fmt(x.net)} <small>/ ${x.n}</small></div>
+      <div class="meter ${x.ok40 ? '' : 'low'}"><i data-w="${Math.max(0, Math.min(100, x.pct * 100))}"></i></div>
+      <div class="st">${x.A} bien · ${x.E} mal · ${x.B} en blanco · ${fmt(Math.max(0, x.pct * 100), 0)} % (mínimo 40 % = ${fmt(0.4 * x.n, 0)})</div></div>`).join('')}</div>
+    ${fallos.length ? `<div class="alert"><b>No llegas al 40 % en el test ${fallos.map(x => x.name).join(' ni en el ')}.</b> Con eso quedarías fuera aunque el otro test fuera perfecto. Repasa ese bloque primero.</div>` : ''}
+    <div class="alert ${ok50 && !fallos.length ? 'good' : ''}"><b>Entre los dos: ${fmt(tot)} de ${totN} (${fmt(Math.max(0, tot / totN * 100), 0)} %).</b> ${ok50 ? 'Pasas el 50 % del total.' : 'Por debajo del 50 % del total.'} Si las 30 preguntas valieran lo mismo, serían unos <b>${fmt(Math.max(0, tot / totN * 120), 0)} de los 120 puntos</b> de conocimientos (estimación).</div>
+    <div class="row"><a class="btn primary" href="#/fallos">Repasar mis fallos ${ARROW}</a><button class="btn ghost" type="button" id="rep">Otro simulacro</button></div>
+    ${r.map(x => `<h2 class="h">Test ${x.name}</h2>${revHTML(x.rev)}`).join('')}
+  </section>`;
+  animarMeters();
+  $('#rep').addEventListener('click', () => startSim());
+  updateBadge();
+}
+function animarMeters() { requestAnimationFrame(() => requestAnimationFrame(() => document.querySelectorAll('.meter>i[data-w]').forEach(i => i.style.width = i.dataset.w + '%'))); }
+
+/* ---------- Mis fallos ---------- */
+function viewFallos() {
+  const all = failedList().sort((a, b) => S.q[a.key].due - S.q[b.key].due || S.q[b.key].bad - S.q[a.key].bad), due = dueList();
+  if (!all.length) {
+    app.innerHTML = `<section class="page narrow"><h1 class="title">Mis fallos</h1><div class="empty">${sigHTML('g', 'lg')}<div style="height:56px"></div><h2>Aún no has fallado ninguna</h2><p>Cuando falles una pregunta, aparecerá aquí y volverá a salir mañana. Si la aciertas, en 3 días; dos veces seguidas, en una semana.</p><a class="btn primary" href="#/test">Hacer un test</a></div></section>`;
+    return;
+  }
+  app.innerHTML = `<section class="page narrow"><h1 class="title">Mis fallos</h1>
+    <p class="lead">Fallada vuelve mañana. Acertada, en 3 días. Acertada dos veces seguidas, en una semana.</p>
+    <div class="mix">
+      <a class="btn primary" href="#/test/f/hoy" ${due.length ? '' : 'aria-disabled="true"'}>Repasar las de hoy<small>${due.length ? plural(due.length, 'pregunta') + ' pendientes' : 'Nada pendiente hoy'}</small></a>
+      <a class="btn" href="#/test/f/todas">Todas mis falladas<small>${plural(all.length, 'pregunta')}</small></a>
+    </div>
+    <h2 class="h">Lista</h2>
+    <ul class="fl" style="padding:0">${all.map(q => { const s = S.q[q.key]; return `<li><div class="meta"><span class="tag">${T[q.tema].corto}</span><span>Fallada ${s.bad === 1 ? '1 vez' : s.bad + ' veces'}</span><span>· vuelve ${cuando(s.due)}</span></div><p>${q.p}</p></li>`; }).join('')}</ul>
+  </section>`;
+}
+function updateBadge() { const n = dueList().length, b = $('#badge'); b.hidden = !n; b.textContent = n > 99 ? '99+' : n; }
+
+/* ---------- Rutas ---------- */
+function route() {
+  const h = location.hash.replace(/^#\/?/, '').split('/');
+  const v = h[0] || 'inicio';
+  if (SIM && v !== 'sim') stopSim();
+  clearInterval(cdTimer); KEYH = null;
+  const go = () => {
+    switch (v) {
+      case 'explica': viewExplica(); break;
+      case 'leer': viewLeer(h[1], parseInt(h[2], 10)); break;
+      case 'fin': viewFin(h[1]); break;
+      case 'test': h[1] ? startTest(h[1], h[2]) : viewTestSetup(); break;
+      case 'sim': viewSim(); break;
+      case 'fallos': viewFallos(); break;
+      default: viewHome();
+    }
+    const tab = { leer: 'explica', fin: 'explica' }[v] || v;
+    document.querySelectorAll('.tabs a').forEach(a => a.dataset.tab === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+    updateBadge();
+    scrollTo(0, 0);
+  };
+  if (document.startViewTransition && !reduce.matches && document.visibilityState === 'visible') {
+    try { const vt = document.startViewTransition(go); [vt.ready, vt.finished, vt.updateCallbackDone].forEach(p => p && p.catch(() => {})); } catch (e) { go(); }
+  } else go();
+}
+window.addEventListener('hashchange', route);
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', aplicarTema);
+aplicarTema();
+if (!TEMAS.length) { app.innerHTML = '<section class="page narrow"><div class="empty"><h2>No se han cargado los temas</h2><p>Faltan los datos del temario.</p></div></section>'; return; }
+route();
+})();
+</script>
+</body>
+</html>
